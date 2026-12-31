@@ -1,0 +1,375 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ปีใหม่กับไอซ์</title>
+<meta name="claude:search" content="A New Year's Eve greeting for Ice in Thai and Indonesian, told as a flight to 2027. Counts down to midnight, launches fireworks where you tap, tears a boarding pass, packs a suitcase with sweet notes stamps a passport and blows a party horn at midnight. Cobalt, yellow and tomato travel-poster look.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anuphan:wght@400;600&family=Kanit:wght@500;700;800&display=swap">
+<style>
+:root{color-scheme:only light;--blue:#1230b5;--navy:#0b1a66;--sun:#ffd12e;--red:#e2391f;--white:#fff}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:#fff;color:var(--navy);font:17px/1.7 Anuphan,"Noto Sans Thai",sans-serif;overflow-x:clip}
+h1,h2{font-family:Kanit,"Noto Sans Thai",sans-serif;font-weight:700;line-height:1.3;margin:0;text-wrap:balance}
+h2{font-size:clamp(28px,4.6vw,44px)}
+h2 [lang=id]{font-size:clamp(18px,2.6vw,22px);font-weight:500;margin-top:4px}
+p{margin:0}span[lang=id]{display:block}
+section{position:relative;overflow:clip;padding:clamp(44px,6vw,80px) max(5vw,18px)}
+section>div{position:relative;max-width:1000px;margin:auto}
+button{font:inherit;color:inherit;background:none;border:0;cursor:pointer;touch-action:manipulation;-webkit-tap-highlight-color:transparent}
+button:focus-visible{outline:3px solid currentColor;outline-offset:4px;border-radius:14px}
+.say{font:700 clamp(20px,2.8vw,26px)/1.5 Kanit,"Noto Sans Thai",sans-serif;min-height:5.4em;margin-top:22px}
+.say [lang=id]{font:400 17px/1.6 Anuphan,sans-serif;margin-top:4px}
+svg.pop{position:absolute;overflow:visible;pointer-events:none;animation:pop 3.2s ease-out infinite}
+@keyframes pop{0%{transform:scale(.15);opacity:0}25%,60%{opacity:1}60%{transform:scale(1)}100%{transform:scale(1.12);opacity:0}}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+.sky{height:clamp(660px,100svh,880px);padding-top:clamp(24px,4vh,48px);padding-bottom:0;background:linear-gradient(#0a1550,#1230b5 55%,#3f7bff);color:#fff;text-align:center;cursor:pointer}
+.sky canvas{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+.sky h1{font-size:clamp(30px,5.4vw,50px)}
+.sky h1 [lang=id]{font-size:clamp(18px,2.8vw,23px);font-weight:500}
+#count{margin-top:10px;font-size:15px}
+#count b{display:block;font:700 clamp(36px,8vw,58px)/1.2 Kanit,sans-serif;font-variant-numeric:tabular-nums;color:var(--sun)}
+#boom{position:relative;margin-top:12px;min-height:48px;padding:8px 24px;border-radius:12px;background:var(--red);color:#fff;font-weight:600}
+.year{position:absolute!important;left:0;right:0;bottom:clamp(120px,21%,190px);max-width:none!important;font:800 min(39vw,300px)/.8 Kanit,sans-serif;color:var(--sun);letter-spacing:-.03em;pointer-events:none}
+.plane{position:absolute;left:50%;bottom:clamp(64px,11%,100px);width:min(86vw,600px);margin-left:max(-43vw,-300px);overflow:visible;animation:fly 5s ease-in-out infinite;pointer-events:none}
+@keyframes fly{0%,100%{transform:translateY(0) rotate(-5deg)}50%{transform:translateY(-14px) rotate(-3deg)}}
+.cloud{position:absolute;left:0;bottom:-1px;width:100%;height:clamp(80px,13%,120px);pointer-events:none}
+</style>
+<section class="sky" id="sky">
+  <canvas id="fw" aria-hidden="true"></canvas>
+  <div class="year" aria-hidden="true">2027</div>
+  <svg class="plane" viewBox="0 0 640 250" aria-hidden="true">
+    <defs><clipPath id="bd"><path id="body" d="M58 112Q52 92 88 92H470Q566 94 598 138Q566 180 470 180H220Q104 176 58 112z"/></clipPath></defs>
+    <path d="M352 96L296 34h38l92 62z" fill="#a9bdf5"/>
+    <path d="M62 108L30 18h58l84 78z" fill="#e2391f"/><path d="M92 74c-24-15-16-31-7-31q5 0 7 7q2-7 7-7c9 0 17 16-7 31z" fill="#fff"/>
+    <path d="M58 112Q52 92 88 92H470Q566 94 598 138Q566 180 470 180H220Q104 176 58 112z" fill="#fff"/>
+    <g clip-path="url(#bd)"><path d="M40 146H610V190H40z" fill="#c9d6fb"/><path d="M40 146H610v9H40z" fill="#e2391f"/></g>
+    <path d="M520 104q36 8 54 26h-46q-10 0-10-12z" fill="#0b1a66"/>
+    <g fill="#1230b5"><rect x="150" y="110" width="20" height="24" rx="9"/><rect x="184" y="110" width="20" height="24" rx="9"/><rect x="218" y="110" width="20" height="24" rx="9"/><rect x="252" y="110" width="20" height="24" rx="9"/><rect x="462" y="110" width="20" height="24" rx="9"/></g>
+    <!-- dua penumpang -->
+    <rect x="296" y="102" width="140" height="40" rx="19" fill="#ffd12e"/>
+    <g stroke-linecap="round"><path d="M322 142q-6-36 18-36t18 36z" fill="#3a1c12"/><circle cx="341" cy="126" r="12" fill="#ffd9b8"/><path d="M329 123q12-14 24 0q-10-3-24 0z" fill="#3a1c12"/><circle cx="391" cy="126" r="12" fill="#f3bd92"/><path d="M378 124q2-18 14-18t13 18q-12-8-27 0z" fill="#171717"/><path d="M336 129q4 4 8 0M387 129q4 4 8 0" fill="none" stroke="#7a2a18" stroke-width="2"/></g>
+    <path d="M366 122c-14-9-9-18-4-18q3 0 4 4q1-4 4-4c5 0 10 9-4 18z" fill="#e2391f"/>
+    <path d="M308 160L206 240h54l150-78z" fill="#5f83f0"/><path d="M308 160L206 240h18l118-79z" fill="#86a3f8"/>
+    <rect x="286" y="190" width="70" height="27" rx="13" fill="#e2391f"/><path d="M340 190h3q13 0 13 13t-13 14h-3z" fill="#8f1d0c"/>
+  </svg>
+  <svg class="cloud" viewBox="0 0 1200 120" preserveAspectRatio="none" aria-hidden="true"><path d="M0 70Q60 10 150 50Q230-10 330 46Q420 0 500 56Q600 4 700 50Q790-6 880 46Q970 6 1050 54Q1130 16 1200 60V120H0z" fill="#fff" opacity=".45"/><path d="M0 96Q90 40 190 82Q290 34 390 84Q500 44 600 86Q700 40 810 82Q910 44 1010 86Q1110 52 1200 90V121H0z" fill="#fff"/></svg>
+  <div>
+    <h1 id="title">เที่ยวบินสู่ปีใหม่ของไอซ์<span lang="id">Penerbangan tahun baru, penumpang: Ice</span></h1>
+    <div id="count" role="timer"><b id="clock">00:00:00</b><span id="clab">ออกเดินทางใน · Berangkat dalam</span></div>
+    <button type="button" id="boom">จุดพลุ · Nyalakan kembang api</button>
+  </div>
+</section>
+
+<style>
+.toot{text-align:center;padding-bottom:0}
+.toot[hidden]{display:none}
+#horn{display:block;position:relative;width:min(620px,100%);margin:10px auto 0;padding:0}
+#horn>svg{display:block;width:100%;overflow:visible}
+#head,#ck,#pipe{transform-box:fill-box}
+#head{transform-origin:50% 100%}#pipe{transform-origin:0 70%}#ck{transform-origin:center}
+.blow #ck{animation:puff .4s ease-in-out infinite alternate}
+.blow #head{animation:nod .4s ease-in-out infinite alternate}
+.blow #pipe{animation:shake .2s linear infinite alternate}
+.blow #waves{opacity:1}
+#waves{opacity:0;transition:opacity .15s}
+@keyframes puff{to{transform:scale(1.3)}}
+@keyframes nod{to{transform:rotate(-3deg)}}
+@keyframes shake{to{transform:rotate(-2.5deg) scale(1.03)}}
+.go{display:inline-block;margin-top:14px;padding:9px 24px;border-radius:12px;background:var(--red);color:#fff;font-weight:600}
+</style>
+<section class="toot" id="toot" hidden data-pop="2"><div>
+  <h2>ไอซ์ เป่าแตรฉลองปีใหม่กัน<span lang="id">Ice, ayo tiup terompet tahun baru</span></h2>
+  <button type="button" id="horn" aria-label="เป่าแตร / Tiup terompet"><svg viewBox="0 0 620 350" aria-hidden="true">
+    <circle cx="225" cy="205" r="165" fill="#ffd12e"/>
+    <g id="head">
+      <path d="M110 330Q84 128 215 116Q342 120 322 330z" fill="#2b1712"/>
+      <path d="M96 352q6-72 84-80h76q78 8 84 80z" fill="#1230b5"/><path d="M190 240h54v38q-27 24-54 0z" fill="#eeb58f"/>
+      <ellipse cx="217" cy="200" rx="73" ry="76" fill="#ffd9b8"/>
+      <path d="M142 200q-4-82 76-84q78 2 74 84q-10-44-46-56q-50 32-104 56z" fill="#2b1712"/>
+      <path d="M168 118L226 10l46 112q-50-22-104-4z" fill="#e2391f"/><path d="M193 71l55-9 11 27-77 5z" fill="#ffd12e"/><circle cx="226" cy="12" r="14" fill="#4fc6f0"/>
+      <g fill="none" stroke="#2b1712" stroke-width="5.5" stroke-linecap="round"><path d="M172 192q11-12 22 0M242 192q11-12 22 0"/></g>
+      <g id="ck" fill="#ff8f8f"><ellipse cx="172" cy="222" rx="17" ry="13"/><ellipse cx="262" cy="222" rx="17" ry="13"/></g>
+      <ellipse cx="218" cy="234" rx="9" ry="8" fill="#a8321f"/>
+    </g>
+    <g id="pipe">
+      <path d="M218 228L430 158Q470 142 506 100L540 222Q492 200 440 204L222 242z" fill="#4fc6f0"/>
+      <path d="M220 236L436 184Q488 178 540 222Q492 200 440 204L222 242z" fill="#1b86c4"/>
+      <path d="M296 203l22-7 5 31-23 4zM368 179l24-8 7 41-25 5z" fill="#e2391f"/>
+      <ellipse cx="523" cy="161" rx="21" ry="64" transform="rotate(-15 523 161)" fill="#0b1a66"/><ellipse cx="523" cy="161" rx="21" ry="64" transform="rotate(-15 523 161)" fill="none" stroke="#ffd12e" stroke-width="7"/>
+    </g>
+    <path d="M300 352q-6-60 14-104l34 6q14 50 10 98z" fill="#1230b5"/><path d="M306 254q-6-34 18-42q30-4 30 22q0 26-22 28z" fill="#ffd9b8"/>
+    <g id="waves" fill="none" stroke="#e2391f" stroke-width="7" stroke-linecap="round"><path d="M566 116q22 30 14 72M590 96q32 46 20 106"/></g>
+  </svg><span class="go">แตะเพื่อเป่า · Ketuk untuk meniup</span></button>
+  <p class="say" id="hsay" aria-live="polite">เปิดเสียงด้วยนะ<span lang="id">Nyalakan suara HP-nya ya</span></p>
+</div></section>
+
+<style>
+.tix{text-align:center;padding-top:clamp(28px,4vw,48px)}
+.pass{display:grid;grid-template-columns:minmax(0,1fr) 230px;margin-top:32px;text-align:start}
+.main,.stub{background:var(--blue);color:#fff;border-radius:22px;padding:22px 26px}
+.stub{background:var(--sun);color:var(--navy);border-inline-start:4px dashed #fff;width:100%;text-align:center;transition:transform .9s cubic-bezier(.3,.9,.4,1)}
+.stub b{display:block;font:700 22px/1.35 Kanit,sans-serif}
+.stub svg{display:block;width:100%;height:58px;margin-top:12px}
+.torn .stub{transform:translate(12px,20px) rotate(7deg)}
+.route{display:flex;align-items:center;gap:16px;font:800 clamp(40px,8vw,72px)/1.1 Kanit,sans-serif}
+.route i{flex:1;height:0;border-top:4px dotted var(--sun);position:relative}
+.route svg{position:absolute;width:38px;left:50%;top:-21px;margin-left:-19px;background:var(--blue)}
+.route b{font-weight:800;color:var(--sun)}
+.main dl{display:grid;grid-template-columns:repeat(auto-fit,minmax(118px,1fr));gap:14px 18px;margin:18px 0 0}
+.main dt{font-size:14px;color:#cbd7ff}.main dd{margin:0;font:700 20px/1.35 Kanit,sans-serif}
+@media(max-width:680px){.pass{grid-template-columns:minmax(0,1fr)}.stub{border-inline-start:0;border-top:4px dashed #fff}.torn .stub{transform:translate(6px,16px) rotate(-3deg)}}
+</style>
+<section class="tix" data-pop="4"><div>
+  <h2>ขอพาเธอไปอยู่ในปี 2027 ของเราด้วยนะ<span lang="id">Aku bawa kamu ke tahun 2027-ku ya</span></h2>
+  <div class="pass" id="pass">
+    <div class="main">
+      <div class="route">2026<i><svg viewBox="0 0 38 38" aria-hidden="true"><path d="M36 19q0 3-6 3h-7l-8 13h-4l4-13H9l-4 5H2l2-8-2-8h3l4 5h6L11 3h4l8 13h7q6 0 6 3z" fill="#ffd12e"/></svg></i><b>2027</b></div>
+      <dl><div><dt>ผู้โดยสาร / Penumpang</dt><dd>ไอซ์ · Ice</dd></div><div><dt>ที่นั่ง / Kursi</dt><dd>ข้างๆ เรา<span lang="id">Di sebelahku</span></dd></div><div><dt>ขึ้นเครื่อง / Boarding</dt><dd>31 Des 2026</dd></div><div><dt>ถึง / Tiba</dt><dd>00:00</dd></div></dl>
+    </div>
+    <button type="button" class="stub" id="stub"><span id="stxt"><b>ฉีกตั๋วตรงนี้</b>Sobek tiketnya di sini</span><svg viewBox="0 0 200 58" preserveAspectRatio="none" aria-hidden="true"><path id="bar" fill="none" stroke="#0b1a66" stroke-width="58"/></svg></button>
+  </div>
+  <p class="say" id="tsay" aria-live="polite" style="padding-top:12px">ตั๋วเที่ยวเดียว ไม่มีขากลับ<span lang="id">Tiket sekali jalan, nggak ada jalan pulang ke 2026</span></p>
+</div></section>
+
+<style>
+.bag{background:var(--sun)}
+.bag>div{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:20px clamp(24px,5vw,64px);align-items:center}
+.bag svg.case{width:100%;max-width:400px;margin:auto;display:block;overflow:visible}
+#items{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:22px}
+#items button{min-height:62px;padding:8px 12px;border-radius:14px;background:#fff;font:700 18px/1.35 Kanit,sans-serif}
+#items [lang=id]{font:400 16px/1.35 Anuphan,sans-serif}
+#items [aria-pressed=true]{background:var(--navy);color:#fff}
+.st{transform:scale(0);transform-box:fill-box;transform-origin:center;transition:transform .5s cubic-bezier(.3,1.8,.5,1)}
+.st.on{transform:scale(1)}
+@media(max-width:700px){.bag>div{grid-template-columns:minmax(0,1fr)}.bag svg.case{max-width:270px}}
+</style>
+<section class="bag" data-pop="3"><div>
+  <div>
+    <h2>เราจะเอาอะไรไปปี 2027 กันดี<span lang="id">Kita bawa apa saja ke 2027?</span></h2>
+    <div id="items"></div>
+  </div>
+  <div>
+    <svg class="case" viewBox="0 0 400 300" aria-hidden="true">
+      <ellipse cx="205" cy="288" rx="180" ry="10" fill="#d9a800"/>
+      <path d="M150 52V24q0-14 14-14h72q14 0 14 14v28" fill="none" stroke="#0b1a66" stroke-width="13"/>
+      <rect x="20" y="48" width="360" height="232" rx="30" fill="#e2391f"/><path d="M330 48h20q30 0 30 30v172q0 30-30 30h-60q60-100 40-232z" fill="#a82410" opacity=".6"/>
+      <path d="M78 48v232M322 48v232" stroke="#0b1a66" stroke-width="13"/><rect x="66" y="142" width="24" height="26" rx="5" fill="#ffd12e"/><rect x="310" y="142" width="24" height="26" rx="5" fill="#ffd12e"/>
+      <g id="stickers"></g>
+    </svg>
+    <p class="say" id="bsay" aria-live="polite">แตะเพื่อใส่กระเป๋า<span lang="id">Ketuk untuk memasukkan ke koper</span></p>
+  </div>
+</div></section>
+
+<style>
+.cap{background:var(--blue);color:#fff}
+.cap>div{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:22px clamp(24px,5vw,56px)}
+.cap h2{grid-column:1/-1}
+.cap p+p{margin-top:12px}
+.cap div[lang=id]{color:#dfe7ff}
+@media(max-width:700px){.cap>div{grid-template-columns:minmax(0,1fr)}.cap div[lang=id]{border-top:3px dotted var(--sun);padding-top:20px}}
+</style>
+<section class="cap" data-pop="2"><div>
+  <h2>ประกาศจากกัปตัน<span lang="id">Pengumuman dari kapten</span></h2>
+  <div>
+    <p>สวัสดีไอซ์ ผู้โดยสารคนสำคัญที่สุดของเที่ยวบินนี้</p>
+    <p>ขอบคุณที่นั่งข้างกันมาตลอดปี 2026 เรื่องเศร้ากับความเหนื่อย ไม่ต้องเอาขึ้นเครื่องนะ ทิ้งไว้กับปีเก่าได้เลย</p>
+    <p>ถ้าปี 2027 มีช่วงที่เครื่องสั่น จับมือเราไว้แน่นๆ เราไม่ไปไหน รักนะ ที่รัก</p>
+  </div>
+  <div lang="id">
+    <p>Halo Ice, penumpang paling penting di penerbangan ini.</p>
+    <p>Makasih sudah duduk di sebelahku sepanjang 2026. Sedih dan capeknya nggak usah dibawa naik, tinggalkan saja di tahun lama.</p>
+    <p>Kalau di 2027 nanti ada guncangan, pegang tanganku erat-erat. Aku nggak ke mana-mana. Aku sayang kamu.</p>
+  </div>
+</div></section>
+
+<style>
+.pas{background:var(--red);color:#fff;text-align:center}
+#book{display:block;width:min(330px,82vw);margin:28px auto 0;padding:0}
+#book svg{display:block;width:100%;overflow:visible}
+#mark{opacity:0;transform:scale(2.4) rotate(10deg);transform-box:fill-box;transform-origin:center;transition:transform .35s cubic-bezier(.5,0,.9,.6),opacity .15s}
+.done #mark{opacity:1;transform:rotate(-13deg)}
+.done #wait{opacity:0}
+</style>
+<section class="pas" data-pop="4"><div>
+  <h2>ประทับตราเข้าปี 2027<span lang="id">Cap paspor masuk 2027</span></h2>
+  <button type="button" id="book" aria-label="พาสปอร์ต / Paspor"><svg viewBox="0 0 330 230" aria-hidden="true">
+    <rect x="4" y="6" width="326" height="224" rx="18" fill="#8f1d0c"/><rect width="326" height="222" rx="18" fill="#0b1a66"/><rect x="10" y="10" width="306" height="202" rx="10" fill="#fffdf5"/><path d="M163 10v202" stroke="#d7dcf0" stroke-width="3"/>
+    <rect x="28" y="32" width="58" height="70" rx="8" fill="#ffd12e"/><path d="M57 86c-32-21-22-41-10-41q7 0 10 9q3-9 10-9c12 0 22 20-10 41z" fill="#e2391f"/>
+    <g fill="#0b1a66" font-family="Kanit,sans-serif" font-weight="700" font-size="19"><text x="98" y="52">Ice</text><text x="98" y="80">ไอซ์</text></g><path d="M28 124h116M28 144h116M28 164h84M28 190h116" stroke="#b9c4ec" stroke-width="6" stroke-linecap="round"/>
+    <circle id="wait" cx="240" cy="110" r="56" fill="none" stroke="#b9c4ec" stroke-width="4" stroke-dasharray="9 9"/>
+    <g id="mark"><circle cx="240" cy="110" r="62" fill="none" stroke="#1f8a4c" stroke-width="6"/><circle cx="240" cy="110" r="52" fill="none" stroke="#1f8a4c" stroke-width="2"/><g fill="#1f8a4c" text-anchor="middle" font-family="Kanit,sans-serif" font-weight="800"><text x="240" y="90" font-size="17">ถึงแล้ว</text><text x="240" y="124" font-size="36">2027</text><text x="240" y="145" font-size="15">berdua</text></g></g>
+  </svg></button>
+  <p class="say" id="secret" aria-live="polite">ตราประทับพร้อมตอนเที่ยงคืน<span lang="id">Capnya siap tepat jam 12 malam</span></p>
+</div></section>
+
+<script>
+{
+const $=i=>document.getElementById(i),pair=([t,d])=>`${t}<span lang="id">${d}</span>`;
+const calm=matchMedia('(prefers-reduced-motion:reduce)').matches;
+const HEART='M100 176C-40 88 6 8 56 8q30 0 44 32Q114 8 144 8c50 0 96 80-44 168z';
+const preview=location.hash==='#preview';
+const target=Date.parse('2027-01-01T00:00:00+07:00');
+const isNew=()=>preview||Date.now()>=target;
+
+// kembang api
+const cv=$('fw'),g=cv.getContext('2d'),sky=$('sky'),cols=['#ff5a3c','#ffd12e','#4fe3ff','#7dff8a','#ff7ad1','#ffffff'];
+let W=0,H=0,P=[],R=[],seen=true,next=0,last=0;
+const size=()=>{const d=Math.min(devicePixelRatio||1,2);W=sky.clientWidth;H=sky.clientHeight;cv.width=W*d;cv.height=H*d;g.setTransform(d,0,0,d,0,0);if(calm)still()};
+const burst=(x,y)=>{
+  if(P.length>1500)return;
+  const c=cols[Math.random()*6|0],c2=cols[Math.random()*6|0],kind=Math.random(),heart=kind<.25,rain=kind>.6,n=heart?60:96,s=2.4+Math.random()*2.2;
+  for(let i=0;i<n;i++){
+    const a=i/n*2*Math.PI;let vx,vy;
+    if(heart){vx=16*Math.sin(a)**3/9*s/2;vy=-(13*Math.cos(a)-5*Math.cos(2*a)-2*Math.cos(3*a)-Math.cos(4*a))/9*s/2}
+    else{const k=s*(i%2?1:.55+Math.random()*.2);vx=Math.cos(a)*k;vy=Math.sin(a)*k}
+    P.push({x,y,vx,vy,l:1,c:heart?c:rain?cols[i%6]:i%2?c:c2});
+  }
+};
+const shoot=(x,y)=>{R.push({x:x+(Math.random()*60-30),y:H*.86,tx:x,ty:y,t:0})};
+const rnd=()=>shoot(W*(.1+Math.random()*.8),H*(.1+Math.random()*.36));
+function still(){g.clearRect(0,0,W,H);for(const[x,y,c]of[[.14,.3,0],[.86,.24,1],[.72,.46,2],[.25,.5,4]]){g.strokeStyle=cols[c];g.lineWidth=2.5;for(let i=0;i<24;i++){const a=i/12*Math.PI;g.beginPath();g.moveTo(W*x+Math.cos(a)*18,H*y+Math.sin(a)*18);g.lineTo(W*x+Math.cos(a)*48,H*y+Math.sin(a)*48);g.stroke()}}}
+const loop=t=>{
+  requestAnimationFrame(loop);
+  if(!seen||document.hidden){last=t;return}
+  const k=Math.min((t-last)/16.7,3);last=t;
+  g.globalCompositeOperation='destination-out';g.globalAlpha=Math.min(.16*k,.6);g.fillRect(0,0,W,H);
+  g.globalCompositeOperation='source-over';g.lineCap='round';
+  if(t>next){rnd();if(isNew())rnd();next=t+(isNew()?550:1100)}
+  R=R.filter(r=>{const a=r.x+(r.tx-r.x)*r.t,b=r.y+(r.ty-r.y)*r.t;r.t+=.028*k;const e=Math.min(r.t,1),x=r.x+(r.tx-r.x)*e,y=r.y+(r.ty-r.y)*e;
+    g.globalAlpha=1;g.strokeStyle='#ffe3cf';g.lineWidth=2.5;g.beginPath();g.moveTo(a,b);g.lineTo(x,y);g.stroke();
+    if(e===1){burst(x,y);return false}return true});
+  P=P.filter(p=>{const x=p.x,y=p.y;p.x+=p.vx*k;p.y+=p.vy*k;p.vx*=.982**k;p.vy=p.vy*.982**k+.022*k;p.l-=.0125*k;if(p.l<=0)return false;
+    g.globalAlpha=p.l;g.strokeStyle=p.c;g.lineWidth=3.2;g.beginPath();g.moveTo(x,y);g.lineTo(p.x,p.y);g.stroke();return true});
+};
+size();addEventListener('resize',size);
+new IntersectionObserver(e=>seen=e[0].isIntersecting).observe(sky);
+if(!calm)requestAnimationFrame(loop);
+sky.addEventListener('click',e=>{
+  if(calm)return;
+  if(e.target.closest('#boom')){for(let i=0;i<5;i++)setTimeout(rnd,i*160);return}
+  const b=sky.getBoundingClientRect();shoot(e.clientX-b.left,Math.min(e.clientY-b.top,H*.7));
+});
+
+
+// kembang api hiasan
+const spots=[[0,16],[100,14],[0,86],[100,84]];
+document.querySelectorAll('[data-pop]').forEach((e,k)=>{
+  const c=['#ff7ad1','#ffd12e','#19b8e8','#35c265','#ff8a3d','#e2391f'].filter(x=>!(e.className==='bag'&&x==='#ffd12e'||e.className==='pas'&&x==='#e2391f'));
+  for(let j=0;j<+e.dataset.pop;j++){
+    let q='';for(let i=0;i<24;i++){const o=i%2;q+=`<path d="M0 ${o?-22:-14}V${o?-62:-40}" transform="rotate(${i*15})" stroke="${c[(i+j)%c.length]}"/><circle cy="${o?-72:-48}" r="3.6" transform="rotate(${i*15})" fill="${c[(i+j+k+2)%c.length]}"/>`}
+    e.insertAdjacentHTML('afterbegin',`<svg class="pop" viewBox="-76 -76 152 152" aria-hidden="true" style="width:clamp(68px,16vw,160px);height:auto;left:calc(${spots[j][0]}% - clamp(34px,8vw,80px));top:calc(${spots[j][1]}% - clamp(34px,8vw,80px));animation-delay:${-(j*.83+k*.4)}s"><g stroke-width="4.5" stroke-linecap="round">${q}</g></svg>`);
+  }
+});
+
+// hitung mundur
+let party=false;const p2=n=>String(n).padStart(2,'0');
+const tick=()=>{
+  if(isNew()){
+    if(party)return;party=true;setTimeout(startHorn,0);
+    $('title').innerHTML=pair(['สวัสดีปีใหม่ 2570 นะ ไอซ์','Selamat Tahun Baru 2027, Ice']);
+    $('clock').textContent='00:00';$('clab').textContent='ถึงแล้ว · Kita sudah sampai, sayang';
+    $('secret').innerHTML=pair(['ถึงแล้ว แตะพาสปอร์ตเพื่อประทับตรา','Sudah sampai, ketuk paspornya']);
+    if(!calm)for(let i=0;i<12;i++)setTimeout(rnd,i*170);
+    return;
+  }
+  const s=Math.ceil((target-Date.now())/1000);
+  $('clock').textContent=p2(s/3600|0)+':'+p2((s/60|0)%60)+':'+p2(s%60);
+};
+tick();setInterval(tick,250);
+
+// terompet: tiap tiupan memainkan satu bagian Auld Lang Syne
+const F={C:261.63,D:293.66,E:329.63,F:349.23,G:392,A:440,c:523.25,d:587.33};
+const tune=['C1 F1.5 F.5 F1 A1 G1.5 F.5 G1 A1','F1.5 F.5 A1 c1 d3','d1 c1.5 A.5 A1 F1 G1.5 F.5 G1 A1','F1.5 D.5 D1 C1 F3'];
+const toots=[["ปู๊น ปู๊น! สวัสดีปีใหม่","Tooot! Selamat tahun baru"],["เป่าให้ดังๆ ให้เรื่องเศร้าปลิวไปเลย","Tiup yang kencang, biar sedihnya terbang"],["เสียงนี้ดังไปถึงใจเราเลย","Suaranya sampai ke hatiku"],["ปี 2027 เริ่มต้นแล้ว รักนะ ไอซ์","2027 sudah mulai. Aku sayang kamu, Ice"]];
+let ac,tn=0,busy=0,tapped=false;
+const play=str=>{
+  const AC=window.AudioContext||window.webkitAudioContext;if(!AC)return 1.6;
+  ac=ac||new AC();ac.resume();
+  let t=ac.currentTime+.05,all=0;const beat=.36;
+  for(const n of str.split(' ')){
+    const len=parseFloat(n.slice(1))*beat,g1=ac.createGain(),lp=ac.createBiquadFilter();
+    lp.type='lowpass';lp.Q.value=2;lp.frequency.setValueAtTime(500,t);lp.frequency.linearRampToValueAtTime(2600,t+.06);lp.frequency.linearRampToValueAtTime(1500,t+len);
+    g1.gain.setValueAtTime(0,t);g1.gain.linearRampToValueAtTime(.16,t+.035);g1.gain.setValueAtTime(.13,t+len*.75);g1.gain.linearRampToValueAtTime(0,t+len*.96);
+    for(const de of[-5,5]){const o=ac.createOscillator();o.type='sawtooth';o.frequency.value=F[n[0]];o.detune.setValueAtTime(de-70,t);o.detune.linearRampToValueAtTime(de,t+.05);o.connect(lp);o.start(t);o.stop(t+len)}
+    lp.connect(g1);g1.connect(ac.destination);t+=len;all+=len;
+  }
+  return all;
+};
+const confetti=()=>{
+  if(calm)return;const b=$('horn');if(b.querySelectorAll('.c').length>120)return;
+  for(let i=0;i<34;i++){
+    const c=document.createElement('span'),k=b.offsetWidth/620,x=(Math.random()*260-150)*k,y=-(60+Math.random()*230)*k;
+    c.className='c';c.style.cssText=`position:absolute;left:84%;top:${36+Math.random()*12}%;width:${6+Math.random()*7}px;height:${10+Math.random()*8}px;border-radius:${i%3?2:9}px;background:${['#e2391f','#ffd12e','#1230b5','#35c265','#ff7ad1','#19b8e8'][i%6]};pointer-events:none`;
+    b.append(c);
+    c.animate([{transform:'scale(.3)',opacity:1},{transform:`translate(${x*.8}px,${y}px) rotate(${Math.random()*500}deg)`,opacity:1,offset:.4,easing:'ease-in'},{transform:`translate(${x*1.3}px,${230*k}px) rotate(${Math.random()*1100}deg)`,opacity:0}],{duration:1900+Math.random()*1100,delay:Math.random()*500,easing:'ease-out',fill:'both'}).onfinish=()=>c.remove();
+  }
+};
+const blow=sound=>{
+  if(busy)return;busy=1;
+  let sec=1.5;if(sound){try{sec=play(tune[tn%4])}catch(e){}$('hsay').innerHTML=pair(toots[tn%4]);tn++}
+  $('horn').className='blow';confetti();if(sec>2)setTimeout(confetti,1300);
+  setTimeout(()=>{$('horn').className='';busy=0},sec*1000);
+};
+$('horn').addEventListener('click',()=>{if(!busy)tapped=true;blow(true)});
+const startHorn=()=>{$('toot').hidden=false;setTimeout(()=>blow(false),700);const iv=setInterval(()=>{if(tapped)clearInterval(iv);else if(!document.hidden)blow(false)},4200)};
+
+// hati beterbangan
+const hearts=el=>{
+  if(calm||el.querySelectorAll('.h').length>60)return;
+  for(let i=0;i<24;i++){
+    const h=document.createElement('span'),x=Math.random()*360-180,y=-40-Math.random()*190,z=.5+Math.random();
+    h.className='h';h.style.cssText='position:absolute;left:50%;top:50%;width:28px;margin-left:-14px;pointer-events:none;z-index:3';
+    h.innerHTML=`<svg viewBox="0 0 200 184" style="display:block;width:100%;height:auto;margin:0"><path d="${HEART}" fill="${cols[i%5]}"/></svg>`;el.append(h);
+    h.animate([{transform:'scale(.2)',opacity:1},{transform:`translate(${x}px,${y}px) scale(${z})`,opacity:1,offset:.5},{transform:`translate(${x*1.2}px,${y-80}px) scale(${z*.7})`,opacity:0}],{duration:1500+Math.random()*900,easing:'ease-out',fill:'forwards'}).onfinish=()=>h.remove();
+  }
+};
+
+// tiket
+let d='';for(let x=2,i=0;x<198;i++){const w=[2,4,3,6,2,5][i%6];d+=`M${x} 29h${w}`;x+=w+[3,2,4,2][i%4]}
+$('bar').setAttribute('d',d);
+$('stub').addEventListener('click',()=>{
+  $('pass').classList.add('torn');$('stxt').innerHTML='<b>เช็กอินแล้ว</b>Sudah check-in';hearts($('stub').parentNode.parentNode);
+  $('tsay').innerHTML=pair(['เช็กอินเรียบร้อย จับมือเราไว้นะ','Check-in berhasil. Pegang tanganku ya, kita berangkat bareng']);
+});
+
+// koper
+const items=[
+ [["ความรัก","Cinta"],["ปีจะเปลี่ยนไปกี่ครั้ง คนที่รักก็ยังเป็นเธอ","Tahun boleh berganti, yang aku sayang tetap kamu"],'#ff7ad1',`<path d="${HEART}" transform="translate(-19 -18) scale(.19)" fill="#fff"/>`],
+ [["รอยยิ้ม","Senyum"],["พลุจะสวยแค่ไหน ก็ไม่เท่ารอยยิ้มของเธอ","Kembang api seindah apa pun kalah sama senyum kamu"],'#ffd12e','<path d="M-11-8v3M11-8v3M-15 5q15 17 30 0" fill="none" stroke="#0b1a66" stroke-width="5" stroke-linecap="round"/>'],
+ [["สุขภาพดี","Sehat"],["แข็งแรงตลอดปีนะ เราอยากดูแลเธอไปนานๆ","Sehat terus ya, aku mau jagain kamu lama-lama"],'#35c265','<path d="M0-16V16M-16 0H16" stroke="#fff" stroke-width="10" stroke-linecap="round"/>'],
+ [["ความฝัน","Mimpi"],["ความฝันของเธอ เราจะช่วยกันพาไปให้ถึง","Mimpi kamu, kita bawa bareng sampai kejadian"],'#19b8e8','<path d="M0-20l6 13 14 2-10 10 2 14-12-7-12 7 2-14-10-10 14-2z" fill="#fff"/>'],
+ [["เวลา","Waktu"],["อีก 365 วันข้างหน้า อยากมีเธออยู่ในทุกวัน","365 hari ke depan, aku mau ada kamu di setiap harinya"],'#fff','<circle r="17" fill="none" stroke="#1230b5" stroke-width="5"/><path d="M0-9V1l8 5" fill="none" stroke="#1230b5" stroke-width="5" stroke-linecap="round"/>'],
+ [["อ้อมกอด","Pelukan"],["เหนื่อยเมื่อไหร่ อ้อมกอดนี้รอเธออยู่เสมอ","Kapan pun kamu capek, pelukanku selalu ada buat kamu"],'#1230b5','<circle cx="-8" cy="-9" r="7" fill="#fff"/><circle cx="8" cy="-9" r="7" fill="#ffd12e"/><path d="M-19 16q0-16 11-16t10 16z" fill="#fff"/><path d="M-2 16q0-16 10-16t11 16z" fill="#ffd12e"/>']];
+const pos=[[132,104],[204,96],[274,112],[136,204],[206,190],[272,216]],packed=new Set;
+$('stickers').innerHTML=items.map((m,i)=>`<g transform="translate(${pos[i]}) rotate(${[-10,6,12,8,-7,-12][i]})"><g class="st" id="st${i}"><circle r="34" fill="${m[2]}" stroke="#fff" stroke-width="4"/>${m[3]}</g></g>`).join('');
+$('items').innerHTML=items.map((m,i)=>`<button type="button" id="it${i}" aria-pressed="false">${pair(m[0])}</button>`).join('');
+items.forEach((m,i)=>$('it'+i).addEventListener('click',()=>{
+  const full=packed.size;packed.add(i);
+  $('it'+i).setAttribute('aria-pressed','true');$('st'+i).classList.add('on');$('bsay').innerHTML=pair(m[1]);
+  const box=$('bsay').parentNode;box.style.position='relative';
+  if(!calm)box.firstElementChild.animate([{transform:'none'},{transform:'translateY(7px) scale(1.03,.96)'},{transform:'translateY(-9px)'},{transform:'none'}],{duration:480,easing:'ease-out'});
+  if(full===5&&packed.size===6)hearts(box);
+}));
+
+// paspor
+$('book').addEventListener('click',()=>{
+  const e=$('book');
+  if(!isNew()){
+    $('secret').innerHTML=pair(['ยังไม่ถึงปี 2027 เลย รอเที่ยงคืนนะที่รัก','Belum sampai 2027. Tunggu jam 12 malam ya, sayang']);
+    if(!calm)e.animate([0,-9,9,-6,6,0].map(x=>({transform:`translateX(${x}px)`})),{duration:420});
+    return;
+  }
+  e.className='done';setTimeout(()=>hearts(e.parentNode),320);
+  $('secret').innerHTML=pair(['คนแรกที่อยากบอกรักในปีนี้คือไอซ์ สวัสดีปีใหม่นะ ที่รัก','Orang pertama yang ingin kubilang sayang di tahun ini adalah kamu. Selamat tahun baru, Ice.']);
+});
+}
+</script>
+</body>
+</html>
