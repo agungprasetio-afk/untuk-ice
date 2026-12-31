@@ -1,0 +1,567 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ปีใหม่กับไอซ์</title>
+<meta name="claude:search" content="A New Year's Eve greeting for Ice in Thai and Indonesian, told as a flight to 2027. Counts down to midnight, launches fireworks where you tap, tears a boarding pass, packs a suitcase with sweet notes, fills a photo booth strip with cartoon couple poses, watches the couple light fireworks together, collects stamps in a passport and blows a party horn at midnight. Cobalt, yellow and tomato travel-poster look.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anuphan:wght@400;600&family=Kanit:wght@500;700;800&display=swap">
+<style>
+:root{color-scheme:only light;--blue:#1230b5;--navy:#0b1a66;--sun:#ffd12e;--red:#e2391f;--white:#fff}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:#fff;color:var(--navy);font:17px/1.7 Anuphan,"Noto Sans Thai",sans-serif;overflow-x:clip}
+h1,h2{font-family:Kanit,"Noto Sans Thai",sans-serif;font-weight:700;line-height:1.3;margin:0;text-wrap:balance}
+h2{font-size:clamp(28px,4.6vw,44px)}
+h2 [lang=id]{font-size:clamp(18px,2.6vw,22px);font-weight:500;margin-top:4px}
+p{margin:0}span[lang=id]{display:block}
+section{position:relative;overflow:clip;padding:clamp(44px,6vw,80px) max(5vw,18px)}
+section>div{position:relative;max-width:1000px;margin:auto}
+button{font:inherit;color:inherit;background:none;border:0;cursor:pointer;touch-action:manipulation;-webkit-tap-highlight-color:transparent}
+button:focus-visible{outline:3px solid currentColor;outline-offset:4px;border-radius:14px}
+.say{font:700 clamp(20px,2.8vw,26px)/1.5 Kanit,"Noto Sans Thai",sans-serif;min-height:5.4em;margin-top:22px}
+.say [lang=id]{font:400 17px/1.6 Anuphan,sans-serif;margin-top:4px}
+svg.pop{position:absolute;overflow:visible;pointer-events:none;animation:pop 3.2s ease-out infinite}
+@keyframes pop{0%{transform:scale(.15);opacity:0}25%,60%{opacity:1}60%{transform:scale(1)}100%{transform:scale(1.12);opacity:0}}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+.sky{height:clamp(660px,100svh,880px);padding-top:clamp(24px,4vh,48px);padding-bottom:0;background:linear-gradient(#0a1550,#1230b5 55%,#3f7bff);color:#fff;text-align:center;cursor:pointer}
+.sky canvas{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+.sky h1{font-size:clamp(30px,5.4vw,50px)}
+.sky h1 [lang=id]{font-size:clamp(18px,2.8vw,23px);font-weight:500}
+#count{margin-top:10px;font-size:15px}
+#count b{display:block;font:700 clamp(36px,8vw,58px)/1.2 Kanit,sans-serif;font-variant-numeric:tabular-nums;color:var(--sun)}
+#boom{position:relative;margin-top:12px;min-height:48px;padding:8px 24px;border-radius:12px;background:var(--red);color:#fff;font-weight:600}
+.year{position:absolute!important;left:0;right:0;bottom:clamp(120px,21%,190px);max-width:none!important;font:800 min(39vw,300px)/.8 Kanit,sans-serif;color:var(--sun);letter-spacing:-.03em;pointer-events:none}
+.plane{position:absolute;left:50%;bottom:clamp(64px,11%,100px);width:min(86vw,600px);margin-left:max(-43vw,-300px);overflow:visible;animation:fly 5s ease-in-out infinite;pointer-events:none}
+@keyframes fly{0%,100%{transform:translateY(0) rotate(-5deg)}50%{transform:translateY(-14px) rotate(-3deg)}}
+.cloud{position:absolute;left:0;bottom:-1px;width:100%;height:clamp(80px,13%,120px);pointer-events:none}
+</style>
+<section class="sky" id="sky">
+  <canvas id="fw" aria-hidden="true"></canvas>
+  <div class="year" aria-hidden="true">2027</div>
+  <svg class="plane" viewBox="0 0 640 250" aria-hidden="true">
+    <defs><g id="avIce">
+<path d="M-76-10Q-80-88 0-90Q80-88 76-10Q82 70 94 146Q66 166 46 140H-46Q-64 168-96 150Q-84 70-76-10z" fill="#2b1712"/><path d="M-75 24Q-84 92-92 150Q-76 160-60 146Q-66 80-60 24z" fill="#8f4f2b"/><path d="M-66 60Q-74 110-78 153" fill="none" stroke="#b87442" stroke-width="4" stroke-linecap="round"/>
+<path d="M-106 192Q-102 98-40 88Q0 116 40 88Q102 98 106 192z" fill="#cfd4dc"/><path d="M-40 88Q0 128 40 88Q34 96 24 78H-24Q-34 96-40 88z" fill="#f5c8a8"/><path d="M-42 88Q0 126 42 88" fill="none" stroke="#a9b0bc" stroke-width="4"/><path d="M0 112V158" stroke="#a9b0bc" stroke-width="3"/><g fill="#8f97a5"><circle cy="122" r="3.5"/><circle cy="138" r="3.5"/><circle cy="154" r="3.5"/></g>
+<path d="M-19 48H19V88Q0 106-19 88z" fill="#efb894"/><ellipse rx="61" ry="66" fill="#ffdfc8"/>
+<path d="M-64-24Q-72 40-62 112Q-46 80-52 34Q-56 0-46-24z" fill="#2b1712"/><path d="M64-24Q72 40 66 116Q46 84 52 34Q56 0 46-24z" fill="#2b1712"/>
+<g fill="none" stroke="#6b4632" stroke-width="4" stroke-linecap="round"><path d="M-40-9q12-6 24-2M16-11q12-4 24 2"/></g><g fill="none" stroke="#2b1712" stroke-width="5" stroke-linecap="round"><path d="M-40 10q11-11 22 0M18 10q11-11 22 0M-40 10l-7-4M40 10l7-4"/></g>
+<path d="M-67-24Q-70-98 0-100Q70-98 67-24Q0-52-67-24z" fill="#25252b"/><path d="M34-94Q68-82 67-24Q56-31 44-35Q52-70 34-94z" fill="#141418"/><path d="M-75-24Q0-60 75-24Q80-8 66-10Q0-38-66-10Q-80-8-75-24z" fill="#3d3d47"/><circle cy="-101" r="5" fill="#3d3d47"/><path d="M100 176C-40 88 6 8 56 8q30 0 44 32Q114 8 144 8c50 0 96 80-44 168z" transform="translate(-13.0 -82.0) scale(0.13)" fill="#fff"/></g><g id="avDia">
+<path d="M-112 192Q-108 102-44 86H44Q108 102 112 192z" fill="#252a36"/><path d="M-20 48H20V92Q0 108-20 92z" fill="#b87d52"/><path d="M-50 98Q-62 62-34 54Q-22 92 0 100Q22 92 34 54Q62 62 50 98Q24 124 0 126Q-24 124-50 98z" fill="#3b4254"/><path d="M0 126V192" stroke="#98a1b5" stroke-width="4"/><path d="M100 176C-40 88 6 8 56 8q30 0 44 32Q114 8 144 8c50 0 96 80-44 168z" transform="translate(-62.0 136.8) scale(0.1)" fill="#fff"/>
+<ellipse cx="-58" cy="8" rx="11" ry="15" fill="#bd8156"/><ellipse cx="58" cy="8" rx="11" ry="15" fill="#bd8156"/><ellipse rx="57" ry="66" fill="#d39c6f"/><rect x="-65" y="4" width="10" height="16" rx="5" fill="#15171c"/>
+<g fill="#1b1615"><circle cx="-55" cy="-40" r="22"/><circle cx="-42" cy="-66" r="24"/><circle cx="-16" cy="-83" r="25"/><circle cx="16" cy="-84" r="25"/><circle cx="43" cy="-67" r="24"/><circle cx="56" cy="-40" r="21"/><circle cx="-59" cy="-17" r="12"/><circle cx="59" cy="-19" r="11"/><circle cx="-34" cy="-45" r="20"/><circle cx="-8" cy="-51" r="21"/><circle cx="20" cy="-49" r="20"/><circle cx="40" cy="-42" r="16"/><circle cx="0" cy="-66" r="28"/></g><g fill="none" stroke="#43362f" stroke-width="4" stroke-linecap="round"><path d="M-52-62q8-14 22-10M-20-88q12-10 24-2M22-74q14-6 22 6M-28-50q10-10 20-2M10-54q12-6 18 4"/></g>
+<g fill="none" stroke="#1b1615" stroke-width="6" stroke-linecap="round"><path d="M-38-6q12-7 23-2M15-8q12-5 23 2"/></g><g fill="none" stroke="#1b1615" stroke-width="5" stroke-linecap="round"><path d="M-36 12q10-10 20 0M16 12q10-10 20 0"/></g><path d="M-15 27Q0 19 15 27" fill="none" stroke="#6b4530" stroke-width="4" stroke-linecap="round"/></g><clipPath id="wd"><rect x="296" y="102" width="140" height="40" rx="19"/></clipPath><clipPath id="bd"><path id="body" d="M58 112Q52 92 88 92H470Q566 94 598 138Q566 180 470 180H220Q104 176 58 112z"/></clipPath></defs>
+    <path d="M352 96L296 34h38l92 62z" fill="#a9bdf5"/>
+    <path d="M62 108L30 18h58l84 78z" fill="#e2391f"/><path d="M92 74c-24-15-16-31-7-31q5 0 7 7q2-7 7-7c9 0 17 16-7 31z" fill="#fff"/>
+    <path d="M58 112Q52 92 88 92H470Q566 94 598 138Q566 180 470 180H220Q104 176 58 112z" fill="#fff"/>
+    <g clip-path="url(#bd)"><path d="M40 146H610V190H40z" fill="#c9d6fb"/><path d="M40 146H610v9H40z" fill="#e2391f"/></g>
+    <path d="M520 104q36 8 54 26h-46q-10 0-10-12z" fill="#0b1a66"/>
+    <g fill="#1230b5"><rect x="150" y="110" width="20" height="24" rx="9"/><rect x="184" y="110" width="20" height="24" rx="9"/><rect x="218" y="110" width="20" height="24" rx="9"/><rect x="252" y="110" width="20" height="24" rx="9"/><rect x="462" y="110" width="20" height="24" rx="9"/></g>
+    <!-- dua penumpang -->
+    <rect x="296" y="102" width="140" height="40" rx="19" fill="#ffd12e"/>
+    <g clip-path="url(#wd)"><g transform="translate(339 125) scale(0.2)"><use href="#avDia"/><path d="M-13 36q13 12 26 0" fill="none" stroke="#a8321f" stroke-width="5" stroke-linecap="round"/></g><g transform="translate(393 126) scale(0.2)"><use href="#avIce"/><g fill="#ff8f8f" opacity=".85"><ellipse cx="-40" cy="26" rx="12" ry="8"/><ellipse cx="40" cy="26" rx="12" ry="8"/></g><path d="M-13 36q13 12 26 0" fill="none" stroke="#a8321f" stroke-width="5" stroke-linecap="round"/></g></g>
+    <path d="M366 122c-14-9-9-18-4-18q3 0 4 4q1-4 4-4c5 0 10 9-4 18z" fill="#e2391f"/>
+    <path d="M308 160L206 240h54l150-78z" fill="#5f83f0"/><path d="M308 160L206 240h18l118-79z" fill="#86a3f8"/>
+    <rect x="286" y="190" width="70" height="27" rx="13" fill="#e2391f"/><path d="M340 190h3q13 0 13 13t-13 14h-3z" fill="#8f1d0c"/>
+  </svg>
+  <svg class="cloud" viewBox="0 0 1200 120" preserveAspectRatio="none" aria-hidden="true"><path d="M0 70Q60 10 150 50Q230-10 330 46Q420 0 500 56Q600 4 700 50Q790-6 880 46Q970 6 1050 54Q1130 16 1200 60V120H0z" fill="#fff" opacity=".45"/><path d="M0 96Q90 40 190 82Q290 34 390 84Q500 44 600 86Q700 40 810 82Q910 44 1010 86Q1110 52 1200 90V121H0z" fill="#fff"/></svg>
+  <div>
+    <h1 id="title">เที่ยวบินสู่ปีใหม่ของไอซ์<span lang="id">Penerbangan tahun baru, penumpang: Ice</span></h1>
+    <div id="count" role="timer"><b id="clock">00:00:00</b><span id="clab">ออกเดินทางใน · Berangkat dalam</span></div>
+    <button type="button" id="boom">จุดพลุ · Nyalakan kembang api</button>
+  </div>
+</section>
+
+<style>
+.toot{text-align:center;padding-bottom:0}
+.toot[hidden]{display:none}
+#horn{display:block;position:relative;width:min(760px,100%);margin:34px auto 0;padding:0}
+#horn>svg{display:block;width:100%;overflow:visible}
+.hd,.ck ellipse,.pipe{transform-box:fill-box}
+.hd{transform-origin:50% 100%}.pipe{transform-origin:0 70%}.ck ellipse{transform-origin:center}
+.blow .ck ellipse{animation:puff .4s ease-in-out infinite alternate}
+.blow .hd{animation:nod .4s ease-in-out infinite alternate}
+.blow .pipe{animation:shake .2s linear infinite alternate}
+.blow .wv{opacity:1}
+.wv{opacity:0;transition:opacity .15s}
+@keyframes puff{to{transform:scale(1.3)}}
+@keyframes nod{to{transform:rotate(-3deg)}}
+@keyframes shake{to{transform:rotate(-2.5deg) scale(1.03)}}
+.go{display:inline-block;margin-top:14px;padding:9px 24px;border-radius:12px;background:var(--red);color:#fff;font-weight:600}
+</style>
+<section class="toot" id="toot" hidden data-pop="2"><div>
+  <h2>เป่าแตรฉลองปีใหม่ด้วยกัน<span lang="id">Tiup terompet tahun baru berdua</span></h2>
+  <button type="button" id="horn" aria-label="เป่าแตร / Tiup terompet"><svg viewBox="0 0 760 360" aria-hidden="true">
+    <circle cx="380" cy="190" r="170" fill="#ffd12e"/>
+    <g transform="translate(296 168)"><g class="hd"><g transform="translate(4 -104) rotate(-6)"><path d="M-20 0L0-50L20 0Q0 8-20 0z" fill="#1230b5"/><path d="M-12-20L9-28L14-15L-16-6z" fill="#4fc6f0"/><circle cy="-51" r="8" fill="#ffd12e" stroke="#fff" stroke-width="2"/></g><use href="#avDia"/>
+<g class="ck" fill="#e58f6c"><ellipse cx="-36" cy="30" rx="15" ry="12"/><ellipse cx="36" cy="30" rx="15" ry="12"/></g><ellipse cx="0" cy="40" rx="8" ry="7" fill="#a8321f"/></g><g transform="scale(-1 1)"><g class="pipe"><g transform="translate(-148.2 -130) scale(.68)">
+<path d="M218 240L430 158Q470 142 506 100L540 222Q492 200 440 204L222 254z" fill="#ff7a5c"/><path d="M220 247L436 184Q488 178 540 222Q492 200 440 204L222 254z" fill="#e2391f"/><path d="M296 212l22-9 8 32-23 5zM368 182l24-9 8 42-25 6z" fill="#ffd12e"/>
+<ellipse cx="523" cy="161" rx="21" ry="64" transform="rotate(-15 523 161)" fill="#0b1a66" stroke="#ffd12e" stroke-width="9"/></g></g><path d="M66 192Q62 110 74 60L102 62Q116 120 108 192z" fill="#2f3544"/><path d="M66 192Q62 110 74 60" fill="none" stroke="#0002" stroke-width="4"/><circle cx="88" cy="46" r="19" fill="#d39c6f"/><path d="M78 36q10 5 20 1M77 46q11 5 22 1" fill="none" stroke="#0003" stroke-width="2.5" stroke-linecap="round"/><g class="wv" fill="none" stroke="#e2391f" stroke-width="6" stroke-linecap="round"><path d="M236-46q14 20 8 46M253-60q20 30 12 66"/></g></g></g>
+    <g transform="translate(464 170)"><g class="hd"><g transform="translate(-6 -96) rotate(-8)"><path d="M-20 0L0-50L20 0Q0 8-20 0z" fill="#e2391f"/><path d="M-12-20L9-28L14-15L-16-6z" fill="#ffd12e"/><circle cy="-51" r="8" fill="#ffd12e" stroke="#fff" stroke-width="2"/></g><use href="#avIce"/>
+<g class="ck" fill="#ff8f8f"><ellipse cx="-36" cy="30" rx="15" ry="12"/><ellipse cx="36" cy="30" rx="15" ry="12"/></g><ellipse cx="0" cy="40" rx="8" ry="7" fill="#a8321f"/></g><g class="pipe"><g transform="translate(-148.2 -130) scale(.68)">
+<path d="M218 240L430 158Q470 142 506 100L540 222Q492 200 440 204L222 254z" fill="#4fc6f0"/><path d="M220 247L436 184Q488 178 540 222Q492 200 440 204L222 254z" fill="#1b86c4"/><path d="M296 212l22-9 8 32-23 5zM368 182l24-9 8 42-25 6z" fill="#ffd12e"/>
+<ellipse cx="523" cy="161" rx="21" ry="64" transform="rotate(-15 523 161)" fill="#0b1a66" stroke="#ffd12e" stroke-width="9"/></g></g><path d="M66 192Q62 110 74 60L102 62Q116 120 108 192z" fill="#dde1e7"/><path d="M66 192Q62 110 74 60" fill="none" stroke="#0002" stroke-width="4"/><circle cx="88" cy="46" r="19" fill="#ffdfc8"/><path d="M78 36q10 5 20 1M77 46q11 5 22 1" fill="none" stroke="#0003" stroke-width="2.5" stroke-linecap="round"/><g class="wv" fill="none" stroke="#e2391f" stroke-width="6" stroke-linecap="round"><path d="M236-46q14 20 8 46M253-60q20 30 12 66"/></g></g>
+  </svg><span class="go">แตะเพื่อเป่า · Ketuk untuk meniup</span></button>
+  <p class="say" id="hsay" aria-live="polite">เปิดเสียงด้วยนะ<span lang="id">Nyalakan suara HP-nya ya</span></p>
+</div></section>
+
+<style>
+.tix{text-align:center;padding-top:clamp(28px,4vw,48px)}
+.pass{display:grid;grid-template-columns:minmax(0,1fr) 230px;margin-top:32px;text-align:start}
+.main,.stub{background:var(--blue);color:#fff;border-radius:22px;padding:22px 26px}
+.stub{background:var(--sun);color:var(--navy);border-inline-start:4px dashed #fff;width:100%;text-align:center;transition:transform .9s cubic-bezier(.3,.9,.4,1)}
+.stub b{display:block;font:700 22px/1.35 Kanit,sans-serif}
+.stub svg{display:block;width:100%;height:58px;margin-top:12px}
+.torn .stub{transform:translate(12px,20px) rotate(7deg)}
+.route{display:flex;align-items:center;gap:16px;font:800 clamp(40px,8vw,72px)/1.1 Kanit,sans-serif}
+.route i{flex:1;height:0;border-top:4px dotted var(--sun);position:relative}
+.route svg{position:absolute;width:38px;left:50%;top:-21px;margin-left:-19px;background:var(--blue)}
+.route b{font-weight:800;color:var(--sun)}
+.main dl{display:grid;grid-template-columns:repeat(auto-fit,minmax(118px,1fr));gap:14px 18px;margin:18px 0 0}
+.main dt{font-size:14px;color:#cbd7ff}.main dd{margin:0;font:700 20px/1.35 Kanit,sans-serif}
+@media(max-width:680px){.pass{grid-template-columns:minmax(0,1fr)}.stub{border-inline-start:0;border-top:4px dashed #fff}.torn .stub{transform:translate(6px,16px) rotate(-3deg)}}
+</style>
+<section class="tix" data-pop="4"><div>
+  <h2>ขอพาเธอไปอยู่ในปี 2027 ของเราด้วยนะ<span lang="id">Aku bawa kamu ke tahun 2027-ku ya</span></h2>
+  <div class="pass" id="pass">
+    <div class="main">
+      <div class="route">2026<i><svg viewBox="0 0 38 38" aria-hidden="true"><path d="M36 19q0 3-6 3h-7l-8 13h-4l4-13H9l-4 5H2l2-8-2-8h3l4 5h6L11 3h4l8 13h7q6 0 6 3z" fill="#ffd12e"/></svg></i><b>2027</b></div>
+      <dl><div><dt>ผู้โดยสาร / Penumpang</dt><dd>ไอซ์ · Ice</dd></div><div><dt>ที่นั่ง / Kursi</dt><dd>ข้างๆ เรา<span lang="id">Di sebelahku</span></dd></div><div><dt>ขึ้นเครื่อง / Boarding</dt><dd>31 Des 2026</dd></div><div><dt>ถึง / Tiba</dt><dd>00:00</dd></div></dl>
+    </div>
+    <button type="button" class="stub" id="stub"><span id="stxt"><b>ฉีกตั๋วตรงนี้</b>Sobek tiketnya di sini</span><svg viewBox="0 0 200 58" preserveAspectRatio="none" aria-hidden="true"><path id="bar" fill="none" stroke="#0b1a66" stroke-width="58"/></svg></button>
+  </div>
+  <p class="say" id="tsay" aria-live="polite" style="padding-top:12px">ตั๋วเที่ยวเดียว ไม่มีขากลับ<span lang="id">Tiket sekali jalan, nggak ada jalan pulang ke 2026</span></p>
+</div></section>
+
+<style>
+.bag{background:var(--sun)}
+.bag>div{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:20px clamp(24px,5vw,64px);align-items:center}
+.bag svg.case{width:100%;max-width:400px;margin:auto;display:block;overflow:visible}
+#items{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:22px}
+#items button{min-height:62px;padding:8px 12px;border-radius:14px;background:#fff;font:700 18px/1.35 Kanit,sans-serif}
+#items [lang=id]{font:400 16px/1.35 Anuphan,sans-serif}
+#items [aria-pressed=true]{background:var(--navy);color:#fff}
+.st{transform:scale(0);transform-box:fill-box;transform-origin:center;transition:transform .5s cubic-bezier(.3,1.8,.5,1)}
+.st.on{transform:scale(1)}
+@media(max-width:700px){.bag>div{grid-template-columns:minmax(0,1fr)}.bag svg.case{max-width:270px}}
+</style>
+<section class="bag" data-pop="3"><div>
+  <div>
+    <h2>เราจะเอาอะไรไปปี 2027 กันดี<span lang="id">Kita bawa apa saja ke 2027?</span></h2>
+    <div id="items"></div>
+  </div>
+  <div>
+    <svg class="case" viewBox="0 0 400 300" aria-hidden="true">
+      <ellipse cx="205" cy="288" rx="180" ry="10" fill="#d9a800"/>
+      <path d="M150 52V24q0-14 14-14h72q14 0 14 14v28" fill="none" stroke="#0b1a66" stroke-width="13"/>
+      <rect x="20" y="48" width="360" height="232" rx="30" fill="#e2391f"/><path d="M330 48h20q30 0 30 30v172q0 30-30 30h-60q60-100 40-232z" fill="#a82410" opacity=".6"/>
+      <path d="M78 48v232M322 48v232" stroke="#0b1a66" stroke-width="13"/><rect x="66" y="142" width="24" height="26" rx="5" fill="#ffd12e"/><rect x="310" y="142" width="24" height="26" rx="5" fill="#ffd12e"/>
+      <g id="stickers"></g>
+    </svg>
+    <p class="say" id="bsay" aria-live="polite">แตะเพื่อใส่กระเป๋า<span lang="id">Ketuk untuk memasukkan ke koper</span></p>
+  </div>
+</div></section>
+
+<style>
+.cap{background:var(--blue);color:#fff}
+.cap>div{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:22px clamp(24px,5vw,56px)}
+.cap h2{grid-column:1/-1}
+.cap p+p{margin-top:12px}
+.cap div[lang=id]{color:#dfe7ff}
+@media(max-width:700px){.cap>div{grid-template-columns:minmax(0,1fr)}.cap div[lang=id]{border-top:3px dotted var(--sun);padding-top:20px}}
+</style>
+<section class="cap" data-pop="2"><div>
+  <h2>ประกาศจากกัปตัน<span lang="id">Pengumuman dari kapten</span></h2>
+  <div>
+    <p>สวัสดีไอซ์ ผู้โดยสารคนสำคัญที่สุดของเที่ยวบินนี้</p>
+    <p>ขอบคุณที่นั่งข้างกันมาตลอดปี 2026 เรื่องเศร้ากับความเหนื่อย ไม่ต้องเอาขึ้นเครื่องนะ ทิ้งไว้กับปีเก่าได้เลย</p>
+    <p>ถ้าปี 2027 มีช่วงที่เครื่องสั่น จับมือเราไว้แน่นๆ เราไม่ไปไหน รักนะ ที่รัก</p>
+  </div>
+  <div lang="id">
+    <p>Halo Ice, penumpang paling penting di penerbangan ini.</p>
+    <p>Makasih sudah duduk di sebelahku sepanjang 2026. Sedih dan capeknya nggak usah dibawa naik, tinggalkan saja di tahun lama.</p>
+    <p>Kalau di 2027 nanti ada guncangan, pegang tanganku erat-erat. Aku nggak ke mana-mana. Aku sayang kamu.</p>
+  </div>
+</div></section>
+
+<style>/*box*/
+.foto{background:#bfe9ff;text-align:center}
+#duo{display:block;position:relative;width:min(600px,100%);margin:34px auto 0;padding:clamp(12px,3vw,20px);background:var(--red);border-radius:26px;box-shadow:0 10px 0 #a82410;color:#fff}
+#duo .sign{display:flex;justify-content:center;align-items:center;gap:12px;font:800 clamp(20px,5vw,32px)/1.3 Kanit,sans-serif;color:var(--sun);padding-bottom:12px}
+#duo .sign i{width:12px;height:12px;border-radius:50%;background:#fff6c8;animation:lamp 1s steps(2) infinite}#duo .sign i:nth-child(even){animation-delay:-.5s}
+@keyframes lamp{50%{background:#ffb700}}
+#layar{display:block;position:relative;border-radius:14px;overflow:hidden;border:6px solid var(--navy);background:var(--navy)}
+.foto svg.sc{display:block;width:100%}
+#num{position:absolute;inset:0;display:grid;place-items:center;font:800 clamp(100px,26vw,170px)/1 Kanit,sans-serif;color:var(--sun);-webkit-text-stroke:4px var(--navy);pointer-events:none}
+#blitz{position:absolute;inset:0;background:#fff;opacity:0;pointer-events:none}
+#strip{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;max-width:760px;margin:30px auto 0;padding:12px 12px 0;background:#fff;box-shadow:0 7px 0 #8fc4e2;transform:rotate(-1.2deg)}
+#strip>span{display:block;aspect-ratio:4/3;background:#e4effa;overflow:hidden}
+#strip p{grid-column:1/-1;font:700 20px/1.4 Kanit,sans-serif;padding:0 0 12px}
+@media(max-width:600px){#strip{grid-template-columns:1fr 1fr;max-width:330px}}
+#jep{font:600 17px/1.7 Anuphan,sans-serif;margin-top:26px}
+</style>
+<section class="foto" data-pop="4"><div>
+  <h2>เข้าตู้ถ่ายรูปด้วยกัน<span lang="id">Foto box berdua sebelum terbang</span></h2>
+  <button type="button" id="duo" aria-label="ถ่ายรูปคู่ / Foto berdua">
+    <span class="sign"><i></i><i></i>PHOTO BOX<i></i><i></i></span>
+    <span id="layar"><span id="pic"></span><span id="num"></span><span id="blitz"></span></span>
+  </button>
+  <button type="button" class="go" id="jep">ถ่ายรูป · Cekrek!</button>
+  <p class="say" id="fsay" aria-live="polite" style="min-height:4.4em">ถ่ายให้ครบ 4 รูปนะ<span lang="id">Ambil 4 foto sampai stripnya penuh</span></p>
+  <div id="strip"><span></span><span></span><span></span><span></span><p>เราสองคน · 2026 → 2027</p></div>
+</div></section>
+
+
+<style>
+.api{height:clamp(740px,100svh,880px);padding-bottom:0;background:linear-gradient(#050a2a,#14226e 62%,#4a3f9e);color:#fff;text-align:center;cursor:pointer}
+.api[hidden]{display:none}
+#langit{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+.api>.dua{position:absolute;bottom:88px;left:50%;width:clamp(620px,100%,800px);transform:translateX(-50%);overflow:visible;pointer-events:none}
+.api .lantai{position:absolute;max-width:none;left:0;right:0;bottom:0;height:90px;background:#0a1140;border-top:6px solid #2b3a94;display:grid;place-items:center}
+.api .go{margin:0}
+#ksay{font:600 18px/1.5 Anuphan,sans-serif;margin-top:8px;min-height:3em}
+.lengan{transform-origin:88px 170px;transition:transform .45s ease-in-out;animation:ayun 1.6s ease-in-out infinite alternate}
+@keyframes ayun{from{rotate:-3deg}to{rotate:3deg}}
+.sulut .lengan{transform:rotate(19deg);animation:none}
+.nyala{opacity:0;transition:opacity .3s}.on .nyala{opacity:1}
+.goy{transform-box:fill-box;transform-origin:50% 100%;animation:goy 1.6s ease-in-out infinite alternate}
+@keyframes goy{from{transform:rotate(-1.5deg)}to{transform:rotate(1.5deg)}}
+#kotak{transform-box:fill-box;transform-origin:50% 100%}
+</style>
+<section class="api" id="api" hidden>
+  <canvas id="langit" aria-hidden="true"></canvas>
+  <svg class="dua" id="dua" viewBox="0 0 760 330" aria-hidden="true">
+    <defs><radialGradient id="cahaya"><stop stop-color="#fff6c8" stop-opacity=".95"/><stop offset=".3" stop-color="#ffd12e" stop-opacity=".45"/><stop offset="1" stop-color="#ffd12e" stop-opacity="0"/></radialGradient></defs>
+    <ellipse cx="380" cy="334" rx="330" ry="26" fill="#0a1140"/>
+    <g transform="translate(222 142)"><g class="goy"><g transform="translate(0 -104)"><path d="M-20 0L0-50L20 0Q0 8-20 0z" fill="#e2391f"/><path d="M-12-20L9-28L14-15L-16-6z" fill="#ffd12e"/><circle cy="-51" r="8" fill="#ffd12e"/></g><use href="#avDia"/><g fill="#e58f6c" opacity=".85"><ellipse cx="-39" cy="27" rx="12" ry="8"/><ellipse cx="39" cy="27" rx="12" ry="8"/></g><path d="M-16 33h32q-3 19-16 19t-16-19z" fill="#a8321f"/><path d="M-13 33h26v5h-26z" fill="#fff"/></g></g>
+    <g transform="translate(538 142)"><g class="goy" style="animation-delay:-.8s"><g transform="translate(0 -96)"><path d="M-20 0L0-50L20 0Q0 8-20 0z" fill="#ff7ad1"/><path d="M-12-20L9-28L14-15L-16-6z" fill="#fff"/><circle cy="-51" r="8" fill="#ffd12e"/></g><use href="#avIce"/><g fill="#ff8f8f" opacity=".85"><ellipse cx="-39" cy="27" rx="12" ry="8"/><ellipse cx="39" cy="27" rx="12" ry="8"/></g><path d="M-16 33h32q-3 19-16 19t-16-19z" fill="#a8321f"/><path d="M-13 33h26v5h-26z" fill="#fff"/></g></g>
+    <path id="sumbu" d="M380 236Q366 214 380 194T380 152" fill="none" stroke="#e9d9b8" stroke-width="5" stroke-linecap="round"/>
+    <g id="kotak"><path d="M342 236h22v22h-22zM369 230h22v28h-22zM396 236h22v22h-22z" fill="#ffd12e"/><path d="M342 236h22v6h-22zM369 230h22v6h-22zM396 236h22v6h-22z" fill="#c98f00"/><rect x="328" y="250" width="104" height="84" rx="8" fill="#e2391f"/><path d="M410 250h14q8 0 8 8v76h-22z" fill="#a82410"/><path d="M328 266h104v9H328z" fill="#ffd12e"/><path d="M100 176C-40 88 6 8 56 8q30 0 44 32Q114 8 144 8c50 0 96 80-44 168z" transform="translate(355.0 284.7) scale(0.21)" fill="#fff"/></g>
+    <g transform="translate(222 142)"><g class="lengan"><path d="M92 40L94-3" stroke="#c9ced8" stroke-width="5" stroke-linecap="round"/><g class="nyala"><circle cx="94" cy="-5" r="62" fill="url(#cahaya)"/><circle class="ujung" cx="94" cy="-5" r="5" fill="#fff"/></g><path d="M66 192Q62 110 74 60L102 62Q116 120 108 192z" fill="#2f3544"/><path d="M66 192Q62 110 74 60" fill="none" stroke="#0003" stroke-width="4"/><circle cx="88" cy="46" r="19" fill="#d39c6f"/><path d="M78 36q10 5 20 1M77 46q11 5 22 1" fill="none" stroke="#0003" stroke-width="2.5" stroke-linecap="round"/></g></g><g transform="translate(538 142) scale(-1 1)"><g class="lengan"><path d="M92 40L94-3" stroke="#c9ced8" stroke-width="5" stroke-linecap="round"/><g class="nyala"><circle cx="94" cy="-5" r="62" fill="url(#cahaya)"/><circle class="ujung" cx="94" cy="-5" r="5" fill="#fff"/></g><path d="M66 192Q62 110 74 60L102 62Q116 120 108 192z" fill="#dde1e7"/><path d="M66 192Q62 110 74 60" fill="none" stroke="#0003" stroke-width="4"/><circle cx="88" cy="46" r="19" fill="#ffdfc8"/><path d="M78 36q10 5 20 1M77 46q11 5 22 1" fill="none" stroke="#0003" stroke-width="2.5" stroke-linecap="round"/></g></g>
+  </svg>
+  <div><h2>จุดพลุด้วยกันสองคน<span lang="id">Nyalakan kembang api berdua</span></h2><p id="ksay" aria-live="polite"></p></div>
+  <div class="lantai"><button type="button" class="go" id="sulut">จุดอีกครั้ง · Nyalakan lagi</button></div>
+</section>
+
+<style>
+.pas{background:var(--red);color:#fff;text-align:center}
+#book{display:block;position:relative;width:min(370px,88vw);margin:28px auto 0;padding:0;perspective:1300px}
+#book>svg{display:block;width:100%;overflow:visible}
+#cover{position:absolute;inset:0;transform-origin:0 50%;transition:transform 1s cubic-bezier(.5,0,.3,1),opacity .25s .72s;backface-visibility:hidden}
+.open #cover{transform:rotateY(-125deg);opacity:0;pointer-events:none}
+.cap1,#mark,#gold{opacity:0;transform:scale(2.5);transform-box:fill-box;transform-origin:center;transition:transform .28s cubic-bezier(.6,0,1,.7),opacity .12s}
+.cap1.on,.done #mark,.done #gold{opacity:1;transform:none}
+.done #gold{transition-delay:.7s}
+.next{animation:nx 1.2s ease-in-out infinite}
+@keyframes nx{50%{stroke:#e2391f;stroke-width:5}}
+</style>
+<section class="pas" data-pop="4"><div>
+  <h2>พาสปอร์ตรักของไอซ์<span lang="id">Paspor cinta milik Ice</span></h2>
+  <button type="button" id="book" aria-label="พาสปอร์ต / Paspor">
+  <svg viewBox="0 0 330 446" aria-hidden="true" font-family="Kanit,sans-serif" font-weight="700" fill="#0b1a66">
+    <defs><clipPath id="ph"><rect x="22" y="44" width="86" height="116" rx="8"/></clipPath></defs>
+    <rect x="5" y="7" width="330" height="444" rx="20" fill="#8f1d0c"/><rect width="330" height="444" rx="20" fill="#0b1a66"/>
+    <rect x="9" y="9" width="312" height="213" rx="10" fill="#e6f6ff"/><rect x="9" y="222" width="312" height="213" rx="10" fill="#fffdf5"/><path d="M9 222H321" stroke="#b9c4ec" stroke-width="3"/>
+    <g opacity=".5" fill="none" stroke="#bfe0f5" stroke-width="2"><path d="M9 190q40-40 78 0t78 0t78 0t78 0M9 176q40-40 78 0t78 0t78 0t78 0M9 120q40-40 78 0t78 0t78 0t78 0M9 106q40-40 78 0t78 0t78 0t78 0"/></g>
+    <text x="22" y="33" font-size="14">หนังสือเดินทางรัก · PASPOR CINTA</text>
+    <g clip-path="url(#ph)"><rect x="22" y="44" width="86" height="116" fill="#ffd12e"/><g transform="translate(65 104) scale(0.44)"><use href="#avIce"/><g fill="#ff8f8f" opacity=".85"><ellipse cx="-40" cy="26" rx="12" ry="8"/><ellipse cx="40" cy="26" rx="12" ry="8"/></g><path d="M-13 36q13 12 26 0" fill="none" stroke="#a8321f" stroke-width="5" stroke-linecap="round"/></g></g>
+    <text x="120" y="57" font-size="11.5" font-weight="500" fill="#5a68a8">ชื่อ / Nama</text><text x="120" y="73" font-size="15">ไอซ์ · Ice</text><text x="120" y="94" font-size="11.5" font-weight="500" fill="#5a68a8">มาจาก / Asal</text><text x="120" y="110" font-size="15">หัวใจเรา · Hatiku</text><text x="120" y="131" font-size="11.5" font-weight="500" fill="#5a68a8">อาชีพ / Pekerjaan</text><text x="120" y="147" font-size="15">ทำให้คิดถึง · Bikin kangen</text><text x="120" y="168" font-size="11.5" font-weight="500" fill="#5a68a8">หมดอายุ / Berlaku</text><text x="120" y="184" font-size="15">ตลอดไป · Selamanya</text>
+    <text x="22" y="211" font-size="13" font-family="monospace" textLength="286" lengthAdjust="spacingAndGlyphs">P&lt;ICE&lt;&lt;KESAYANGANKU&lt;&lt;2026&lt;2027&lt;&lt;&lt;</text>
+    <g id="gold"><path d="M128.0 158.0L122.4 163.6L125.0 171.0L117.5 173.6L116.7 181.5L108.8 180.5L104.7 187.2L98.0 183.0L91.3 187.2L87.2 180.5L79.3 181.5L78.5 173.6L71.0 171.0L73.6 163.6L68.0 158.0L73.6 152.4L71.0 145.0L78.5 142.4L79.3 134.5L87.2 135.5L91.3 128.8L98.0 133.0L104.7 128.8L108.8 135.5L116.7 134.5L117.5 142.4L125.0 145.0L122.4 152.4z" fill="#f0a500"/><circle cx="98" cy="158" r="21" fill="#ffd12e"/><path d="M100 176C-40 88 6 8 56 8q30 0 44 32Q114 8 144 8c50 0 96 80-44 168z" transform="translate(90.5 146.1) scale(0.075)" fill="#e2391f"/><text x="98" y="172" font-size="9.5" text-anchor="middle">VISA</text></g>
+    <circle cx="54" cy="276" r="30" fill="none" stroke="#c3ccee" stroke-width="3" stroke-dasharray="7 7"/><g transform="rotate(-12 54 276)"><g class="cap1" id="s1" fill="#d92f74" text-anchor="middle"><circle cx="54" cy="276" r="33" fill="#fffdf5" stroke="#d92f74" stroke-width="4"/><circle cx="54" cy="276" r="27" fill="none" stroke="#d92f74" stroke-width="1.5"/><path d="M100 176C-40 88 6 8 56 8q30 0 44 32Q114 8 144 8c50 0 96 80-44 168z" transform="translate(46.5 254.1) scale(0.075)" fill="#d92f74"/><text x="54" y="284" font-size="14">รัก</text><text x="54" y="296" font-size="10">CINTA</text></g></g>
+    <circle cx="118" cy="329" r="30" fill="none" stroke="#c3ccee" stroke-width="3" stroke-dasharray="7 7"/><g transform="rotate(10 118 329)"><g class="cap1" id="s2" fill="#c26a00" text-anchor="middle"><circle cx="118" cy="329" r="33" fill="#fffdf5" stroke="#c26a00" stroke-width="4"/><circle cx="118" cy="329" r="27" fill="none" stroke="#c26a00" stroke-width="1.5"/><path d="M110 308v2M126 308v2M107 314q11 8 22 0" fill="none" stroke="#c26a00" stroke-width="3" stroke-linecap="round"/><text x="118" y="337" font-size="14">ยิ้ม</text><text x="118" y="349" font-size="10">SENYUM</text></g></g>
+    <circle cx="54" cy="385" r="30" fill="none" stroke="#c3ccee" stroke-width="3" stroke-dasharray="7 7"/><g transform="rotate(-6 54 385)"><g class="cap1" id="s3" fill="#1230b5" text-anchor="middle"><circle cx="54" cy="385" r="33" fill="#fffdf5" stroke="#1230b5" stroke-width="4"/><circle cx="54" cy="385" r="27" fill="none" stroke="#1230b5" stroke-width="1.5"/><circle cx="49" cy="367" r="5"/><circle cx="60" cy="367" r="5"/><path d="M41 380q2-9 13-6q11-3 14 6z"/><text x="54" y="393" font-size="14">กอด</text><text x="54" y="405" font-size="10">PELUK</text></g></g>
+    <circle id="wait" cx="237" cy="329" r="60" fill="none" stroke="#c3ccee" stroke-width="4" stroke-dasharray="9 9"/><text id="wt" x="237" y="336" font-size="22" text-anchor="middle" fill="#c3ccee">00:00</text>
+    <g transform="rotate(-13 237 329)"><g id="mark" fill="#1f8a4c" text-anchor="middle" font-weight="800"><circle cx="237" cy="329" r="68" fill="#fffdf5" stroke="#1f8a4c" stroke-width="7"/><circle cx="237" cy="329" r="57" fill="none" stroke="#1f8a4c" stroke-width="2"/><text x="237" y="306" font-size="18">ถึงแล้ว</text><text x="237" y="344" font-size="41">2027</text><text x="237" y="366" font-size="16">berdua</text></g></g>
+  </svg>
+  <svg id="cover" viewBox="0 0 330 446" aria-hidden="true" font-family="Kanit,sans-serif" font-weight="700" fill="#ffd12e" text-anchor="middle">
+    <rect width="330" height="444" rx="20" fill="#0b1a66"/><path d="M0 20Q0 0 20 0H34V444H20Q0 444 0 424z" fill="#071047"/><rect x="50" y="18" width="262" height="408" rx="12" fill="none" stroke="#ffd12e" stroke-width="2.5"/>
+    <text x="181" y="84" font-size="27">พาสปอร์ตรัก</text><text x="181" y="112" font-size="18" font-weight="500">PASPOR CINTA</text>
+    <circle cx="181" cy="218" r="68" fill="none" stroke="#ffd12e" stroke-width="4"/><path d="M113 218h136M181 150q-46 68 0 136M181 150q46 68 0 136M124 182q57 22 114 0M124 254q57-22 114 0" fill="none" stroke="#ffd12e" stroke-width="2" opacity=".6"/><path d="M100 176C-40 88 6 8 56 8q30 0 44 32Q114 8 144 8c50 0 96 80-44 168z" transform="translate(139.0 181.36) scale(0.42)" fill="#ffd12e"/>
+    <text x="181" y="336" font-size="30">ICE</text><rect x="86" y="362" width="190" height="42" rx="10" fill="#ffd12e"/><text x="181" y="389" font-size="17" fill="#0b1a66">แตะเปิด · Buka</text>
+  </svg></button>
+  <p class="say" id="secret" aria-live="polite">แตะเพื่อเปิดพาสปอร์ต<span lang="id">Ketuk untuk membuka paspornya</span></p>
+</div></section>
+
+<script>
+{
+const $=i=>document.getElementById(i),pair=([t,d])=>`${t}<span lang="id">${d}</span>`;
+const calm=matchMedia('(prefers-reduced-motion:reduce)').matches;
+const HEART='M100 176C-40 88 6 8 56 8q30 0 44 32Q114 8 144 8c50 0 96 80-44 168z';
+const preview=location.hash==='#preview';
+const target=Date.parse('2027-01-01T00:00:00+07:00');
+const isNew=()=>preview||Date.now()>=target;
+
+// kembang api
+const cv=$('fw'),g=cv.getContext('2d'),sky=$('sky'),cols=['#ff5a3c','#ffd12e','#4fe3ff','#7dff8a','#ff7ad1','#ffffff'];
+let W=0,H=0,P=[],R=[],seen=true,next=0,last=0;
+const size=()=>{const d=Math.min(devicePixelRatio||1,2);W=sky.clientWidth;H=sky.clientHeight;cv.width=W*d;cv.height=H*d;g.setTransform(d,0,0,d,0,0);if(calm)still()};
+const burst=(x,y)=>{
+  if(P.length>1500)return;
+  const c=cols[Math.random()*6|0],c2=cols[Math.random()*6|0],kind=Math.random(),heart=kind<.25,rain=kind>.6,n=heart?60:96,s=2.4+Math.random()*2.2;
+  for(let i=0;i<n;i++){
+    const a=i/n*2*Math.PI;let vx,vy;
+    if(heart){vx=16*Math.sin(a)**3/9*s/2;vy=-(13*Math.cos(a)-5*Math.cos(2*a)-2*Math.cos(3*a)-Math.cos(4*a))/9*s/2}
+    else{const k=s*(i%2?1:.55+Math.random()*.2);vx=Math.cos(a)*k;vy=Math.sin(a)*k}
+    P.push({x,y,vx,vy,l:1,c:heart?c:rain?cols[i%6]:i%2?c:c2});
+  }
+};
+const shoot=(x,y)=>{R.push({x:x+(Math.random()*60-30),y:H*.86,tx:x,ty:y,t:0})};
+const rnd=()=>shoot(W*(.1+Math.random()*.8),H*(.1+Math.random()*.36));
+function still(){g.clearRect(0,0,W,H);for(const[x,y,c]of[[.14,.3,0],[.86,.24,1],[.72,.46,2],[.25,.5,4]]){g.strokeStyle=cols[c];g.lineWidth=2.5;for(let i=0;i<24;i++){const a=i/12*Math.PI;g.beginPath();g.moveTo(W*x+Math.cos(a)*18,H*y+Math.sin(a)*18);g.lineTo(W*x+Math.cos(a)*48,H*y+Math.sin(a)*48);g.stroke()}}}
+const loop=t=>{
+  requestAnimationFrame(loop);
+  if(!seen||document.hidden){last=t;return}
+  const k=Math.min((t-last)/16.7,3);last=t;
+  g.globalCompositeOperation='destination-out';g.globalAlpha=Math.min(.16*k,.6);g.fillRect(0,0,W,H);
+  g.globalCompositeOperation='source-over';g.lineCap='round';
+  if(t>next){rnd();if(isNew())rnd();next=t+(isNew()?550:1100)}
+  R=R.filter(r=>{const a=r.x+(r.tx-r.x)*r.t,b=r.y+(r.ty-r.y)*r.t;r.t+=.028*k;const e=Math.min(r.t,1),x=r.x+(r.tx-r.x)*e,y=r.y+(r.ty-r.y)*e;
+    g.globalAlpha=1;g.strokeStyle='#ffe3cf';g.lineWidth=2.5;g.beginPath();g.moveTo(a,b);g.lineTo(x,y);g.stroke();
+    if(e===1){burst(x,y);return false}return true});
+  P=P.filter(p=>{const x=p.x,y=p.y;p.x+=p.vx*k;p.y+=p.vy*k;p.vx*=.982**k;p.vy=p.vy*.982**k+.022*k;p.l-=.0125*k;if(p.l<=0)return false;
+    g.globalAlpha=p.l;g.strokeStyle=p.c;g.lineWidth=3.2;g.beginPath();g.moveTo(x,y);g.lineTo(p.x,p.y);g.stroke();return true});
+};
+size();addEventListener('resize',size);
+new IntersectionObserver(e=>seen=e[0].isIntersecting).observe(sky);
+if(!calm)requestAnimationFrame(loop);
+sky.addEventListener('click',e=>{
+  if(calm)return;
+  if(e.target.closest('#boom')){for(let i=0;i<5;i++)setTimeout(rnd,i*160);return}
+  const b=sky.getBoundingClientRect();shoot(e.clientX-b.left,Math.min(e.clientY-b.top,H*.7));
+});
+
+
+// kembang api hiasan
+const spots=[[0,16],[100,14],[0,86],[100,84]];
+document.querySelectorAll('[data-pop]').forEach((e,k)=>{
+  const c=['#ff7ad1','#ffd12e','#19b8e8','#35c265','#ff8a3d','#e2391f'].filter(x=>!(e.className==='bag'&&x==='#ffd12e'||e.className==='pas'&&x==='#e2391f'));
+  for(let j=0;j<+e.dataset.pop;j++){
+    let q='';for(let i=0;i<24;i++){const o=i%2;q+=`<path d="M0 ${o?-22:-14}V${o?-62:-40}" transform="rotate(${i*15})" stroke="${c[(i+j)%c.length]}"/><circle cy="${o?-72:-48}" r="3.6" transform="rotate(${i*15})" fill="${c[(i+j+k+2)%c.length]}"/>`}
+    e.insertAdjacentHTML('afterbegin',`<svg class="pop" viewBox="-76 -76 152 152" aria-hidden="true" style="width:clamp(68px,16vw,160px);height:auto;left:calc(${spots[j][0]}% - clamp(34px,8vw,80px));top:calc(${spots[j][1]}% - clamp(34px,8vw,80px));animation-delay:${-(j*.83+k*.4)}s"><g stroke-width="4.5" stroke-linecap="round">${q}</g></svg>`);
+  }
+});
+
+// hitung mundur
+let party=false;const p2=n=>String(n).padStart(2,'0');
+const tick=()=>{
+  if(isNew()){
+    if(party)return;party=true;setTimeout(startHorn,0);
+    $('title').innerHTML=pair(['สวัสดีปีใหม่ 2570 นะ ไอซ์','Selamat Tahun Baru 2027, Ice']);
+    $('clock').textContent='00:00';$('clab').textContent='ถึงแล้ว · Kita sudah sampai, sayang';
+    $('secret').innerHTML=pair(['ถึงปี 2027 แล้ว แตะพาสปอร์ตเลย','Sudah sampai di 2027, ketuk paspornya']);
+    if(!calm)for(let i=0;i<12;i++)setTimeout(rnd,i*170);
+    return;
+  }
+  const s=Math.ceil((target-Date.now())/1000);
+  $('clock').textContent=p2(s/3600|0)+':'+p2((s/60|0)%60)+':'+p2(s%60);
+};
+
+// terompet: tiap tiupan memainkan satu bagian Auld Lang Syne
+const F={C:261.63,D:293.66,E:329.63,F:349.23,G:392,A:440,c:523.25,d:587.33};
+const tune=['C1 F1.5 F.5 F1 A1 G1.5 F.5 G1 A1','F1.5 F.5 A1 c1 d3','d1 c1.5 A.5 A1 F1 G1.5 F.5 G1 A1','F1.5 D.5 D1 C1 F3'];
+const toots=[["ปู๊น ปู๊น! สวัสดีปีใหม่","Tooot! Selamat tahun baru"],["เป่าให้ดังๆ ให้เรื่องเศร้าปลิวไปเลย","Tiup yang kencang, biar sedihnya terbang"],["เสียงนี้ดังไปถึงใจเราเลย","Suaranya sampai ke hatiku"],["ปี 2027 เริ่มต้นแล้ว รักนะ ไอซ์","2027 sudah mulai. Aku sayang kamu, Ice"]];
+let ac,tn=0,busy=0,tapped=false,hornT;
+const play=str=>{
+  const AC=window.AudioContext||window.webkitAudioContext;if(!AC)return 1.6;
+  ac=ac||new AC();ac.resume();
+  let t=ac.currentTime+.05,all=0;const beat=.36;
+  for(const n of str.split(' ')){
+    const len=parseFloat(n.slice(1))*beat,g1=ac.createGain(),lp=ac.createBiquadFilter();
+    lp.type='lowpass';lp.Q.value=2;lp.frequency.setValueAtTime(500,t);lp.frequency.linearRampToValueAtTime(2600,t+.06);lp.frequency.linearRampToValueAtTime(1500,t+len);
+    g1.gain.setValueAtTime(0,t);g1.gain.linearRampToValueAtTime(.16,t+.035);g1.gain.setValueAtTime(.13,t+len*.75);g1.gain.linearRampToValueAtTime(0,t+len*.96);
+    for(const de of[-5,5]){const o=ac.createOscillator();o.type='sawtooth';o.frequency.value=F[n[0]];o.detune.setValueAtTime(de-70,t);o.detune.linearRampToValueAtTime(de,t+.05);o.connect(lp);o.start(t);o.stop(t+len)}
+    lp.connect(g1);g1.connect(ac.destination);t+=len;all+=len;
+  }
+  return all;
+};
+const confetti=(b=$('horn'),left='84%')=>{
+  if(calm)return;if(b.querySelectorAll('.c').length>120)return;
+  for(let i=0;i<34;i++){
+    const c=document.createElement('span'),k=b.offsetWidth/620,x=(Math.random()*260-150)*k,y=-(60+Math.random()*230)*k;
+    c.className='c';c.style.cssText=`position:absolute;z-index:4;left:${left};top:${36+Math.random()*12}%;width:${6+Math.random()*7}px;height:${10+Math.random()*8}px;border-radius:${i%3?2:9}px;background:${['#e2391f','#ffd12e','#1230b5','#35c265','#ff7ad1','#19b8e8'][i%6]};pointer-events:none`;
+    b.append(c);
+    c.animate([{transform:'scale(.3)',opacity:1},{transform:`translate(${x*.8}px,${y}px) rotate(${Math.random()*500}deg)`,opacity:1,offset:.4,easing:'ease-in'},{transform:`translate(${x*1.3}px,${230*k}px) rotate(${Math.random()*1100}deg)`,opacity:0}],{duration:1900+Math.random()*1100,delay:Math.random()*500,easing:'ease-out',fill:'both'}).onfinish=()=>c.remove();
+  }
+};
+const blow=sound=>{
+  if(busy===2||busy&&!sound)return;busy=sound?2:1;clearTimeout(hornT);
+  let sec=1.5;if(sound){try{sec=play(tune[tn%4])}catch(e){}$('hsay').innerHTML=pair(toots[tn%4]);tn++}
+  const h=$('horn'),both=()=>{confetti(h,'88%');confetti(h,'10%')};h.className='blow';both();if(sec>2)setTimeout(both,1500);
+  hornT=setTimeout(()=>{$('horn').className='';busy=0},sec*1000);
+};
+$('horn').addEventListener('click',()=>{tapped=true;blow(true)});
+const startHorn=()=>{$('toot').hidden=false;$('api').hidden=false;dispatchEvent(new Event('resize'));setTimeout(()=>blow(false),700);const iv=setInterval(()=>{if(tapped)clearInterval(iv);else if(!document.hidden)blow(false)},4200)};
+
+// hati beterbangan
+const hearts=el=>{
+  if(calm||el.querySelectorAll('.h').length>60)return;
+  for(let i=0;i<24;i++){
+    const h=document.createElement('span'),x=Math.random()*360-180,y=-40-Math.random()*190,z=.5+Math.random();
+    h.className='h';h.style.cssText='position:absolute;left:50%;top:50%;width:28px;margin-left:-14px;pointer-events:none;z-index:3';
+    h.innerHTML=`<svg viewBox="0 0 200 184" style="display:block;width:100%;height:auto;margin:0"><path d="${HEART}" fill="${cols[i%5]}"/></svg>`;el.append(h);
+    h.animate([{transform:'scale(.2)',opacity:1},{transform:`translate(${x}px,${y}px) scale(${z})`,opacity:1,offset:.5},{transform:`translate(${x*1.2}px,${y-80}px) scale(${z*.7})`,opacity:0}],{duration:1500+Math.random()*900,easing:'ease-out',fill:'forwards'}).onfinish=()=>h.remove();
+  }
+};
+
+// tiket
+let d='';for(let x=2,i=0;x<198;i++){const w=[2,4,3,6,2,5][i%6];d+=`M${x} 29h${w}`;x+=w+[3,2,4,2][i%4]}
+$('bar').setAttribute('d',d);
+$('stub').addEventListener('click',()=>{
+  $('pass').classList.add('torn');$('stxt').innerHTML='<b>เช็กอินแล้ว</b>Sudah check-in';hearts($('stub').parentNode.parentNode);
+  $('tsay').innerHTML=pair(['เช็กอินเรียบร้อย จับมือเราไว้นะ','Check-in berhasil. Pegang tanganku ya, kita berangkat bareng']);
+});
+
+// koper
+const items=[
+ [["ความรัก","Cinta"],["ปีจะเปลี่ยนไปกี่ครั้ง คนที่รักก็ยังเป็นเธอ","Tahun boleh berganti, yang aku sayang tetap kamu"],'#ff7ad1',`<path d="${HEART}" transform="translate(-19 -18) scale(.19)" fill="#fff"/>`],
+ [["รอยยิ้ม","Senyum"],["พลุจะสวยแค่ไหน ก็ไม่เท่ารอยยิ้มของเธอ","Kembang api seindah apa pun kalah sama senyum kamu"],'#ffd12e','<path d="M-11-8v3M11-8v3M-15 5q15 17 30 0" fill="none" stroke="#0b1a66" stroke-width="5" stroke-linecap="round"/>'],
+ [["สุขภาพดี","Sehat"],["แข็งแรงตลอดปีนะ เราอยากดูแลเธอไปนานๆ","Sehat terus ya, aku mau jagain kamu lama-lama"],'#35c265','<path d="M0-16V16M-16 0H16" stroke="#fff" stroke-width="10" stroke-linecap="round"/>'],
+ [["ความฝัน","Mimpi"],["ความฝันของเธอ เราจะช่วยกันพาไปให้ถึง","Mimpi kamu, kita bawa bareng sampai kejadian"],'#19b8e8','<path d="M0-20l6 13 14 2-10 10 2 14-12-7-12 7 2-14-10-10 14-2z" fill="#fff"/>'],
+ [["เวลา","Waktu"],["อีก 365 วันข้างหน้า อยากมีเธออยู่ในทุกวัน","365 hari ke depan, aku mau ada kamu di setiap harinya"],'#fff','<circle r="17" fill="none" stroke="#1230b5" stroke-width="5"/><path d="M0-9V1l8 5" fill="none" stroke="#1230b5" stroke-width="5" stroke-linecap="round"/>'],
+ [["อ้อมกอด","Pelukan"],["เหนื่อยเมื่อไหร่ อ้อมกอดนี้รอเธออยู่เสมอ","Kapan pun kamu capek, pelukanku selalu ada buat kamu"],'#1230b5','<circle cx="-8" cy="-9" r="7" fill="#fff"/><circle cx="8" cy="-9" r="7" fill="#ffd12e"/><path d="M-19 16q0-16 11-16t10 16z" fill="#fff"/><path d="M-2 16q0-16 10-16t11 16z" fill="#ffd12e"/>']];
+const pos=[[132,104],[204,96],[274,112],[136,204],[206,190],[272,216]],packed=new Set;
+$('stickers').innerHTML=items.map((m,i)=>`<g transform="translate(${pos[i]}) rotate(${[-10,6,12,8,-7,-12][i]})"><g class="st" id="st${i}"><circle r="34" fill="${m[2]}" stroke="#fff" stroke-width="4"/>${m[3]}</g></g>`).join('');
+$('items').innerHTML=items.map((m,i)=>`<button type="button" id="it${i}" aria-pressed="false">${pair(m[0])}</button>`).join('');
+items.forEach((m,i)=>$('it'+i).addEventListener('click',()=>{
+  const full=packed.size;packed.add(i);
+  $('it'+i).setAttribute('aria-pressed','true');$('st'+i).classList.add('on');$('bsay').innerHTML=pair(m[1]);
+  const box=$('bsay').parentNode;box.style.position='relative';
+  if(!calm)box.firstElementChild.animate([{transform:'none'},{transform:'translateY(7px) scale(1.03,.96)'},{transform:'translateY(-9px)'},{transform:'none'}],{duration:480,easing:'ease-out'});
+  if(full===5&&packed.size===6)hearts(box);
+}));
+
+// menyalakan kembang api berdua
+{
+  const cv=$('langit'),q=cv.getContext('2d'),box=$('api'),dua=$('dua'),tips=[...dua.querySelectorAll('.ujung')];
+  const pal=['#ff5a3c','#ffd12e','#4fe3ff','#7dff8a','#ff7ad1','#ffffff'];
+  const kata=[["หัวใจดวงนี้เป็นของเธอ","Hati ini punya kamu"],["ชื่อของเธอสวยที่สุดบนฟ้า","Namamu paling indah di langit"],["ปี 2027 เราไปด้วยกันนะ","2027, kita jalani bareng ya"]];
+  let w=0,h=0,sp=[],rk=[],dots=[],fuse=-1,vis=false,run=false,nth=0,tl=0,wait=0,bunyi=false;
+  const fit=()=>{const d=Math.min(devicePixelRatio||1,2);w=box.clientWidth;h=box.clientHeight;cv.width=w*d;cv.height=h*d;q.setTransform(d,0,0,d,0,0)};
+  const at=e=>{const a=e.getBoundingClientRect(),b=box.getBoundingClientRect();return[a.x+a.width/2-b.x,a.y+a.height/2-b.y]};
+  const inSvg=(x,y)=>{const m=dua.getScreenCTM(),b=box.getBoundingClientRect();return[m.a*x+m.e-b.x,m.d*y+m.f-b.y]};
+  const boom=()=>{if(!bunyi||!ac)return;try{const n=ac.sampleRate*.6|0,bf=ac.createBuffer(1,n,ac.sampleRate),a=bf.getChannelData(0);for(let i=0;i<n;i++)a[i]=(Math.random()*2-1)*(1-i/n)**4;const o=ac.createBufferSource(),f=ac.createBiquadFilter(),v=ac.createGain();f.type='lowpass';f.frequency.value=420;v.gain.value=.55;o.buffer=bf;o.connect(f);f.connect(v);v.connect(ac.destination);o.start()}catch(e){}};
+  const pecah=(x,y)=>{
+    boom();const a=pal[Math.random()*6|0],b=pal[Math.random()*6|0],n=80,v=(2+Math.random()*1.6)*Math.min(1,w/620+.25);
+    for(let i=0;i<n&&sp.length<1300;i++){const t=i/n*6.283,k=v*(i%3?1:.5);sp.push({x,y,vx:Math.cos(t)*k,vy:Math.sin(t)*k,l:1,d:.013,c:i%2?a:b,s:3})}
+  };
+  const titik=k=>{ // titik-titik pembentuk hati / tulisan
+    const W2=Math.min(w*.8,460),H2=Math.min(h*.23,190),o=document.createElement('canvas');o.width=W2;o.height=H2;const g2=o.getContext('2d');g2.textAlign='center';g2.textBaseline='middle';
+    if(k===0){const z=H2/190;g2.translate(W2/2-100*z,2*z);g2.scale(z,z);g2.lineWidth=13;g2.stroke(new Path2D(HEART))}
+    else{const t=k===1?'ICE':'2027';let f=H2*1.05;g2.font=`800 ${f}px Kanit,sans-serif`;f*=Math.min(1,W2*.94/g2.measureText(t).width);g2.font=`800 ${f}px Kanit,sans-serif`;g2.fillText(t,W2/2,H2/2)}
+    const im=g2.getImageData(0,0,o.width,o.height).data,r=[],st=k?Math.max(7,W2/58):6;for(let y=0;y<o.height;y+=st)for(let x=0;x<o.width;x+=st)if(im[((y|0)*o.width+(x|0))*4+3]>120)r.push([x-W2/2,y-H2/2]);return r;
+  };
+  const bentuk=(k,cx,cy)=>{boom();titik(k).forEach(([x,y],i)=>dots.push({cx,cy,x,y,t:0,c:k===0?(i%3?'#ff7ad1':'#ff5a3c'):k===1?(i%2?'#4fe3ff':'#ffffff'):(i%2?'#ffd12e':'#ff9d3c'),p:Math.random()*6}))};
+  const luncur=(tx,ty,fn)=>{const[x,y]=inSvg(380,232);rk.push({x,y,tx,ty,t:0,fn});if(!calm)$('kotak').animate([{transform:'none'},{transform:'scale(1.08,.9)'},{transform:'none'}],{duration:240})};
+  const jalan=()=>{
+    if(run)return;run=true;const k=nth++%3;$('ksay').innerHTML=pair(kata[k]);dua.classList.add('on');
+    setTimeout(()=>dua.classList.add('sulut'),500);
+    setTimeout(()=>fuse=0,1050);
+    setTimeout(()=>dua.classList.remove('sulut'),1500);
+    setTimeout(()=>luncur(w*.2,h*.36,pecah),1900);setTimeout(()=>luncur(w*.8,h*.32,pecah),2200);
+    setTimeout(()=>luncur(w*.5,h*.37,(x,y)=>bentuk(k,x,y)),2700);
+    setTimeout(()=>luncur(w*.12,h*.27,pecah),3900);setTimeout(()=>luncur(w*.88,h*.42,pecah),4300);
+    setTimeout(()=>{run=false;wait=performance.now()+3200},5600);
+  };
+  const frame=t=>{
+    requestAnimationFrame(frame);const k=Math.min((t-tl)/16.7,3);tl=t;if(!vis||document.hidden)return;
+    if(!run&&t>wait)jalan();
+    q.globalCompositeOperation='destination-out';q.globalAlpha=Math.min(.2*k,.6);q.fillRect(0,0,w,h);q.globalCompositeOperation='source-over';q.lineCap='round';
+    if(dua.classList.contains('on'))for(const e of tips){const[x,y]=at(e);for(let i=0;i<3;i++){const a=Math.random()*6.283,v=1.2+Math.random()*2.6;sp.push({x,y,vx:Math.cos(a)*v,vy:Math.sin(a)*v,l:.8,d:.05,c:i?'#ffe27a':'#ffffff',s:1.8})}}
+    if(fuse>=0){fuse+=.02*k;const f=Math.min(fuse,1),pth=$('sumbu'),L=pth.getTotalLength(),pt=pth.getPointAtLength(L*(1-f)),[x,y]=inSvg(pt.x,pt.y);pth.style.strokeDasharray=`${L*(1-f)} ${L}`;for(let i=0;i<4;i++)sp.push({x,y,vx:Math.random()*3-1.5,vy:-Math.random()*2.4,l:.8,d:.05,c:'#ffb347',s:2.2});if(fuse>=1){fuse=-1;setTimeout(()=>pth.style.strokeDasharray='',3200)}}
+    rk=rk.filter(r=>{const e0=1-(1-r.t)**2;r.t=Math.min(1,r.t+.022*k);const e1=1-(1-r.t)**2,X=e=>r.x+(r.tx-r.x)*e,Y=e=>r.y+(r.ty-r.y)*e;q.globalAlpha=1;q.strokeStyle='#ffe9b8';q.lineWidth=3.5;q.beginPath();q.moveTo(X(e0),Y(e0));q.lineTo(X(e1),Y(e1));q.stroke();if(r.t===1){r.fn(r.tx,r.ty);return false}return true});
+    sp=sp.filter(p=>{const x=p.x,y=p.y;p.x+=p.vx*k;p.y+=p.vy*k;p.vx*=.98**k;p.vy=p.vy*.98**k+.024*k;p.l-=p.d*k;if(p.l<=0)return false;q.globalAlpha=Math.min(1,p.l);q.strokeStyle=p.c;q.lineWidth=p.s;q.beginPath();q.moveTo(x,y);q.lineTo(p.x,p.y);q.stroke();return true});
+    dots=dots.filter(p=>{p.t+=k/60;const e=1-(1-Math.min(1,p.t/.7))**3,drop=Math.max(0,p.t-2.5);if(drop>1)return false;q.globalAlpha=(1-drop)*(.75+.25*Math.sin(t/90+p.p));q.fillStyle=p.c;q.beginPath();q.arc(p.cx+p.x*e,p.cy+p.y*e+drop*drop*50,w<500?2.3:3.1,0,6.3);q.fill();return true});
+  };
+  $('ksay').innerHTML=pair(kata[0]);fit();
+  addEventListener('resize',fit);
+  if(calm){dua.classList.add('on');const gambar=()=>{if(!w)return;q.clearRect(0,0,w,h);for(const[x,y]of titik(0)){q.fillStyle='#ff7ad1';q.beginPath();q.arc(w/2+x,h*.37+y,3,0,6.3);q.fill()}};gambar();addEventListener('resize',gambar)}
+  else{new IntersectionObserver(e=>vis=e[0].isIntersecting,{threshold:.25}).observe(box);requestAnimationFrame(frame)}
+  box.addEventListener('click',e=>{
+    bunyi=true;try{const AC=window.AudioContext||window.webkitAudioContext;ac=ac||new AC();ac.resume()}catch(x){}
+    if(calm){$('ksay').innerHTML=pair(kata[++nth%3]);return}
+    if(e.target.closest('#sulut')){if(run)luncur(w*(.15+Math.random()*.7),h*(.27+Math.random()*.15),pecah);else jalan()}
+    else{const b=box.getBoundingClientRect();luncur(e.clientX-b.x,Math.min(e.clientY-b.y,h*.5),pecah)}
+  });
+}
+
+// paspor: buka sampul, kumpulkan 3 cap, lalu cap 2027 setelah tengah malam
+const caps=[
+ ["ได้ตรา “รัก” แล้ว รักไอซ์ทุกวันเลย","Dapat cap Cinta! Aku sayang Ice setiap hari"],
+ ["ได้ตรา “ยิ้ม” แล้ว ยิ้มของเธอคือวิวที่สวยที่สุด","Dapat cap Senyum! Senyummu pemandangan paling indah"],
+ ["ได้ตรา “กอด” แล้ว กอดนี้ใช้ได้ไม่จำกัด","Dapat cap Peluk! Berlaku tanpa batas"]];
+let step=0;
+const thump=()=>{try{
+  const AC=window.AudioContext||window.webkitAudioContext;ac=ac||new AC();ac.resume();
+  const o=ac.createOscillator(),v=ac.createGain(),t=ac.currentTime+.2;
+  o.frequency.setValueAtTime(170,t);o.frequency.exponentialRampToValueAtTime(48,t+.13);v.gain.setValueAtTime(0,t);v.gain.linearRampToValueAtTime(.5,t+.008);v.gain.exponentialRampToValueAtTime(.001,t+.2);
+  o.connect(v);v.connect(ac.destination);o.start(t);o.stop(t+.22);
+}catch(e){}};
+const hit=()=>{thump();if(!calm)$('book').animate([{transform:'none'},{transform:'translateY(9px) scale(.975)'},{transform:'none'}],{duration:220,delay:230})};
+$('book').addEventListener('click',()=>{
+  const e=$('book'),say=m=>$('secret').innerHTML=pair(m);
+  if(step===0){step=1;e.classList.add('open');say(["ในนี้มีตราให้สะสม แตะเลย","Ada cap yang bisa dikumpulkan, ketuk terus ya"]);return}
+  if(step<4){$('s'+step).classList.add('on');say(caps[step-1]);hit();step++;if(step===4)$('wait').setAttribute('class','next');return}
+  if(!isNew()){
+    const m=Math.ceil((target-Date.now())/60000),h=m/60|0,q=m%60;
+    say([`เหลือตราสุดท้าย รออีก ${h} ชม. ${q} นาที นะที่รัก`,`Tinggal cap terakhir. Tunggu ${h} jam ${q} menit lagi ya, sayang`]);
+    if(!calm)e.animate([0,-9,9,-6,6,0].map(x=>({transform:`translateX(${x}px)`})),{duration:420});
+    return;
+  }
+  if(step===4){step=5;$('wt').textContent='';e.classList.add('done');hit()}
+  setTimeout(()=>{hearts(e.parentNode);confetti(e,'50%')},300);
+  say(['คนแรกที่อยากบอกรักในปีนี้คือไอซ์ สวัสดีปีใหม่นะ ที่รัก','Orang pertama yang ingin kubilang sayang di tahun ini adalah kamu. Selamat tahun baru, Ice.']);
+});
+// photo box: karakter berdua di empat suasana
+const smile='<path d="M-14 36q14 14 28 0" fill="none" stroke="#a8321f" stroke-width="5" stroke-linecap="round"/>',grin='<path d="M-16 33h32q-3 19-16 19t-16-19z" fill="#a8321f"/><path d="M-13 33h26v5h-26z" fill="#fff"/>';
+const blush=c=>`<g fill="${c}" opacity=".85"><ellipse cx="-39" cy="27" rx="12" ry="8"/><ellipse cx="39" cy="27" rx="12" ry="8"/></g>`;
+const him=(x,y,r,m)=>`<g transform="translate(${x} ${y}) rotate(${r}) scale(.96)"><use href="#avDia"/>${blush('#e58f6c')}${m}</g>`;
+const her=(x,y,r,m)=>`<g transform="translate(${x} ${y}) rotate(${r}) scale(.96)"><use href="#avIce"/>${blush('#ff8f8f')}${m}</g>`;
+const hrt=(x,y,k,f)=>`<path d="${HEART}" transform="translate(${x-100*k} ${y-92*k}) scale(${k})" fill="${f}"/>`;
+const vee=(x,y,sk,sl,f)=>`<g transform="translate(${x} ${y}) scale(${f} 1)"><path d="M-20 130L-13 22H15L30 130z" fill="${sl}"/><g stroke="${sk}" stroke-width="12" stroke-linecap="round"><path d="M-5 0L-13-34M6 0L15-33"/></g><circle cy="8" r="17" fill="${sk}"/><path d="M-8 6q9 6 17 0" fill="none" stroke="#0003" stroke-width="3" stroke-linecap="round"/></g>`;
+const wrap=q=>`<svg class="sc" viewBox="0 0 400 300" aria-hidden="true">${q}</svg>`;
+let lip='';for(let x=0;x<400;x+=40)lip+=`<path d="M${x} 0h20v300h-20z" fill="#e0457f"/><path d="M${x+20} 0h6v300h-6z" fill="#b92c62"/>`;
+let star='';for(let k=0;k<34;k++)star+=`<circle cx="${(k*97)%400}" cy="${(k*53)%170}" r="${k%4?1.6:3}" fill="#fff"/>`;
+let bulb='';for(let k=0;k<7;k++)bulb+=`<circle cx="${50+k*50}" cy="16" r="9" fill="#fff3b0"/>`;
+const scenes=[
+ // tirai photo box
+ wrap(`<rect width="400" height="300" fill="#ff6fa5"/>${lip}${him(134,152,6,grin)}${her(268,154,-6,grin)}${hrt(201,50,.2,'#fff')}${hrt(36,56,.17,'#ffd12e')}${hrt(366,56,.17,'#ffd12e')}${vee(376,200,'#ffdfc8','#dde1e7',1)}${vee(24,200,'#d39c6f','#2f3544',1)}`),
+ // selfie di cermin
+ wrap(`<rect width="400" height="300" fill="#f3c9a0"/><path d="M0 60H400M0 120H400M0 180H400M0 240H400M70 0V60M200 0V60M330 0V60M130 60V120M270 60V120" stroke="#e3b084" stroke-width="3"/><rect x="28" y="30" width="344" height="290" rx="26" fill="#fff"/><rect x="38" y="40" width="324" height="290" rx="18" fill="#bfe6ee"/><path d="M60 40h50L38 150V90zM330 40h32v20L300 160z" fill="#fff" opacity=".45"/><g>${bulb}</g>${her(272,162,-6,smile)}${him(146,160,6,smile)}<g transform="translate(-36 26)"><path d="M54 300Q56 240 84 214L112 232Q98 262 104 300z" fill="#2f3544"/><rect x="72" y="146" width="50" height="88" rx="10" fill="#e9edf4" stroke="#15171c" stroke-width="4"/><rect x="78" y="152" width="24" height="24" rx="7" fill="#15171c"/><circle cx="86" cy="160" r="4.5" fill="#6aa5d8"/><circle cx="94" cy="168" r="4.5" fill="#6aa5d8"/>${hrt(97,204,.1,'#e2391f')}<g stroke="#d39c6f" stroke-width="11" stroke-linecap="round"><path d="M70 214h30M70 228h26M124 210l-10 6"/></g></g>`),
+ // malam di jalan, seperti suasana foto Ice
+ wrap(`<rect width="400" height="300" fill="#0a1030"/>${star}<circle cx="336" cy="52" r="24" fill="#fff3b0"/><circle cx="326" cy="46" r="22" fill="#0a1030"/><path d="M0 220H400V300H0z" fill="#1d2233"/><path d="M0 220H400" stroke="#39415c" stroke-width="4"/><path d="M4 172q14-10 26 0v56h-26z" fill="#e8e8ee"/><path d="M4 192h26v16h-26z" fill="#15171c"/><ellipse cx="200" cy="170" rx="190" ry="140" fill="#fff" opacity=".1"/>${him(132,152,5,grin)}${her(264,156,-7,smile)}${vee(350,200,'#ffdfc8','#dde1e7',1)}<g stroke-width="6" stroke-linecap="round"><path d="M44 60V34M44 60V86M44 60H18M44 60H70M44 60L26 42M44 60L62 78M44 60L62 42M44 60L26 78" stroke="#ffd12e"/><path d="M196 46V28M196 46V64M196 46H178M196 46H214" stroke="#ff7ad1"/></g>`),
+ // di kabin pesawat, kembang api di jendela
+ wrap(`<rect width="400" height="300" fill="#dfe8fb"/><path d="M0 0H400V26H0z" fill="#b9c9f2"/><path d="M0 26H400" stroke="#8fa6e2" stroke-width="4"/>${[[70,'#ff5a3c','#ffd12e'],[200,'#4fe3ff','#ff7ad1'],[330,'#7dff8a','#ffd12e']].map(([x,a,b],k)=>`<rect x="${x-46}" y="38" width="92" height="124" rx="42" fill="#fff" stroke="#b9c9f2" stroke-width="4"/><rect x="${x-34}" y="50" width="68" height="100" rx="31" fill="#1230b5"/><g transform="translate(${x} ${k===1?78:86})" stroke-width="4" stroke-linecap="round">${[0,45,90,135,180,225,270,315].map((d,q)=>`<path d="M0-8V-22" transform="rotate(${d})" stroke="${q%2?a:b}"/>`).join('')}</g>`).join('')}
+ <path d="M24 300V150Q24 96 78 96H190Q200 96 200 110V300z" fill="#e2391f"/><path d="M200 300V110Q200 96 210 96H322Q376 96 376 150V300z" fill="#c92d15"/><path d="M200 104V300" stroke="#8f1d0c" stroke-width="5"/>
+ ${him(134,160,7,smile)}${her(266,162,-7,grin)}${hrt(201,60,.24,'#e2391f')}<path d="M96 300L150 236M304 300L252 240" stroke="#ffd12e" stroke-width="11"/><g transform="translate(200 268)"><path d="M-62 34Q-44-2-6 0L-2 26Q-26 30-34 44z" fill="#2f3544"/><path d="M62 34Q44-2 6 0L2 26Q26 30 34 44z" fill="#dde1e7"/><circle cx="-7" cy="13" r="15" fill="#d39c6f"/><circle cx="9" cy="13" r="15" fill="#ffdfc8"/><path d="M-2 6q8 4 14 0M-3 15q9 4 16 0" fill="none" stroke="#0003" stroke-width="3" stroke-linecap="round"/></g>`)];
+const poses=[["ใกล้กันแบบนี้ทุกปีเลยนะ","Dekat begini terus ya, setiap tahun"],["เซลฟี่หน้ากระจกกับคนที่รัก","Selfie di cermin sama kesayangan"],["ค่ำคืนนี้มีเธออยู่ข้างๆ","Malam ini ada kamu di sampingku"],["จับมือกันบินไปปี 2027 นะ","Gandengan tangan, kita terbang ke 2027"]];
+let snap=false,pose=0;$('pic').innerHTML=scenes[0];
+const click3=()=>{try{const AC=window.AudioContext||window.webkitAudioContext;ac=ac||new AC();ac.resume();
+  for(const d of[0,.09]){const n=ac.sampleRate*.04|0,bf=ac.createBuffer(1,n,ac.sampleRate),a=bf.getChannelData(0);for(let i=0;i<n;i++)a[i]=(Math.random()*2-1)*(1-i/n)**3;const q=ac.createBufferSource(),v=ac.createGain();v.gain.value=.35;q.buffer=bf;q.connect(v);v.connect(ac.destination);q.start(ac.currentTime+d)}
+}catch(e){}};
+const shootPhoto=()=>{
+  if(snap)return;snap=true;const k=pose++%4,cell=$('strip').children[k];
+  try{const AC=window.AudioContext||window.webkitAudioContext;ac=ac||new AC();ac.resume()}catch(e){}
+  $('pic').innerHTML=scenes[k];
+  const go=()=>{
+    $('num').textContent='';click3();$('fsay').innerHTML=pair(poses[k]);cell.innerHTML=scenes[k];
+    if(!calm){$('blitz').animate([{opacity:1},{opacity:1,offset:.25},{opacity:0}],{duration:650});cell.animate([{transform:'translateY(-60px) scale(1.25)',opacity:0},{transform:'none',opacity:1}],{duration:600,easing:'cubic-bezier(.3,1.5,.5,1)'})}
+    setTimeout(()=>{if(k===3){hearts($('duo').parentNode);confetti($('duo'),'50%')}snap=false},500);
+  };
+  if(calm)return go();
+  let n=3;const step=()=>{if(!n)return go();$('num').textContent=n--;$('num').animate([{transform:'scale(1.6)',opacity:0},{transform:'scale(1)',opacity:1}],{duration:240});setTimeout(step,pose===1?600:400)};step();
+};
+$('duo').addEventListener('click',shootPhoto);$('jep').addEventListener('click',shootPhoto);
+
+// dijalankan paling akhir, setelah semua bagian siap
+addEventListener('hashchange',()=>location.reload());
+tick();setInterval(tick,250);
+}
+</script>
+</body>
+</html>
