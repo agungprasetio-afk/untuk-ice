@@ -282,13 +282,12 @@ const tick=()=>{
   const s=Math.ceil((target-Date.now())/1000);
   $('clock').textContent=p2(s/3600|0)+':'+p2((s/60|0)%60)+':'+p2(s%60);
 };
-tick();setInterval(tick,250);
 
 // terompet: tiap tiupan memainkan satu bagian Auld Lang Syne
 const F={C:261.63,D:293.66,E:329.63,F:349.23,G:392,A:440,c:523.25,d:587.33};
 const tune=['C1 F1.5 F.5 F1 A1 G1.5 F.5 G1 A1','F1.5 F.5 A1 c1 d3','d1 c1.5 A.5 A1 F1 G1.5 F.5 G1 A1','F1.5 D.5 D1 C1 F3'];
 const toots=[["ปู๊น ปู๊น! สวัสดีปีใหม่","Tooot! Selamat tahun baru"],["เป่าให้ดังๆ ให้เรื่องเศร้าปลิวไปเลย","Tiup yang kencang, biar sedihnya terbang"],["เสียงนี้ดังไปถึงใจเราเลย","Suaranya sampai ke hatiku"],["ปี 2027 เริ่มต้นแล้ว รักนะ ไอซ์","2027 sudah mulai. Aku sayang kamu, Ice"]];
-let ac,tn=0,busy=0,tapped=false;
+let ac,tn=0,busy=0,tapped=false,hornT;
 const play=str=>{
   const AC=window.AudioContext||window.webkitAudioContext;if(!AC)return 1.6;
   ac=ac||new AC();ac.resume();
@@ -312,12 +311,12 @@ const confetti=()=>{
   }
 };
 const blow=sound=>{
-  if(busy)return;busy=1;
+  if(busy===2||busy&&!sound)return;busy=sound?2:1;clearTimeout(hornT);
   let sec=1.5;if(sound){try{sec=play(tune[tn%4])}catch(e){}$('hsay').innerHTML=pair(toots[tn%4]);tn++}
   $('horn').className='blow';confetti();if(sec>2)setTimeout(confetti,1300);
-  setTimeout(()=>{$('horn').className='';busy=0},sec*1000);
+  hornT=setTimeout(()=>{$('horn').className='';busy=0},sec*1000);
 };
-$('horn').addEventListener('click',()=>{if(!busy)tapped=true;blow(true)});
+$('horn').addEventListener('click',()=>{tapped=true;blow(true)});
 const startHorn=()=>{$('toot').hidden=false;setTimeout(()=>blow(false),700);const iv=setInterval(()=>{if(tapped)clearInterval(iv);else if(!document.hidden)blow(false)},4200)};
 
 // hati beterbangan
@@ -369,6 +368,9 @@ $('book').addEventListener('click',()=>{
   e.className='done';setTimeout(()=>hearts(e.parentNode),320);
   $('secret').innerHTML=pair(['คนแรกที่อยากบอกรักในปีนี้คือไอซ์ สวัสดีปีใหม่นะ ที่รัก','Orang pertama yang ingin kubilang sayang di tahun ini adalah kamu. Selamat tahun baru, Ice.']);
 });
+// dijalankan paling akhir, setelah semua bagian siap
+addEventListener('hashchange',()=>location.reload());
+tick();setInterval(tick,250);
 }
 </script>
 </body>
